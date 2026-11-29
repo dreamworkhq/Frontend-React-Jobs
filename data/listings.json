@@ -1,9 +1,234 @@
 {
-  "generatedAt": "2026-11-28T18:42:04.056Z",
+  "generatedAt": "2026-11-29T19:10:05.901Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Frontend-React-Jobs",
   "count": 600,
   "listings": [
+    {
+      "id": "b6d63686-a6a1-46b3-a3a0-9ecc10fb4475",
+      "title": "Fullstack Developer - React Vite & Node.js - México Only",
+      "company": "Dacodes Mx",
+      "companyDomain": "dacodes.com",
+      "location": "Guadalajara, Jalisco, Mexico",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "firstIndexedAt": "2026-11-29T17:01:55.633Z",
+      "url": "https://www.dreamworkhq.com/job/b6d63686-a6a1-46b3-a3a0-9ecc10fb4475?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "23a2ad2a-8e35-4d54-a90f-6c676d8129b0",
+      "title": "Senior Front-End Engineer (React / Next.js / TypeScript)",
+      "company": "volarixs",
+      "companyDomain": "volarixs.com",
+      "location": "Ukraine",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-29T11:37:57.303Z",
+      "firstIndexedAt": "2026-11-29T14:34:59.535Z",
+      "url": "https://www.dreamworkhq.com/job/23a2ad2a-8e35-4d54-a90f-6c676d8129b0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "6d322d57-70d1-43e4-96e7-9f16da62d8b0",
+      "title": "Engineering Team Lead - Front End",
+      "company": "Capitalontap",
+      "companyDomain": "capitalontap.com",
+      "location": "London",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-27T13:39:51.000Z",
+      "firstIndexedAt": "2026-11-29T11:16:31.228Z",
+      "url": "https://www.dreamworkhq.com/job/6d322d57-70d1-43e4-96e7-9f16da62d8b0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "461611cc-0c81-4dc1-a979-2aeaf0f14eea",
+      "title": "Brand Experience - Senior Frontend Software Engineer",
+      "company": "Betsson",
+      "companyDomain": "betsson.com",
+      "location": "Malta",
+      "remoteType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-27T09:11:08.000Z",
+      "firstIndexedAt": "2026-11-29T09:16:44.261Z",
+      "url": "https://www.dreamworkhq.com/job/461611cc-0c81-4dc1-a979-2aeaf0f14eea?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "234383ef-647b-46a9-9af1-c9aa48c55f23",
+      "title": "Frontend Developer",
+      "company": "Nngroup",
+      "companyDomain": "nngroup.com",
+      "location": "Budapest",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-27T09:01:21.958Z",
+      "firstIndexedAt": "2026-11-29T06:05:08.056Z",
+      "url": "https://www.dreamworkhq.com/job/234383ef-647b-46a9-9af1-c9aa48c55f23?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "d2a4c19f-c8c3-4ed4-99c7-7d121674ce16",
+      "title": "Senior Full-Stack Developer im Produktteam | Java, Spring, React | Bremen (m/w/d)",
+      "company": "encoway",
+      "companyDomain": "encoway.de",
+      "location": "Bremen, 28359, Germany",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T14:16:43.000Z",
+      "firstIndexedAt": "2026-11-29T02:37:43.472Z",
+      "url": "https://www.dreamworkhq.com/job/d2a4c19f-c8c3-4ed4-99c7-7d121674ce16?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "d57351b0-f077-4d26-924e-2b4f02acf0e5",
+      "title": "Senior React Developer",
+      "company": "Fulcrum Digital",
+      "companyDomain": "fulcrumdigital.com",
+      "location": "Pune City, Maharashtra, 411001, India",
+      "remoteType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T06:46:33.000Z",
+      "firstIndexedAt": "2026-11-29T02:37:31.596Z",
+      "url": "https://www.dreamworkhq.com/job/d57351b0-f077-4d26-924e-2b4f02acf0e5?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "02e2b96a-20ac-40dd-8860-7bdbf29fab87",
+      "title": "Software Developer (ReactJS + Python)",
+      "company": "Linde Engineering India",
+      "companyDomain": "lindeindia.com",
+      "location": "Vadodara, India, Gujarat",
+      "remoteType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T14:58:31.000Z",
+      "firstIndexedAt": "2026-11-29T02:35:50.133Z",
+      "url": "https://www.dreamworkhq.com/job/02e2b96a-20ac-40dd-8860-7bdbf29fab87?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "b1ea8ec5-6dff-4e40-88ad-be1880c1ba12",
+      "title": "Senior Software Engineer (Next.js/Express/TypeScript) - OP02327",
+      "company": "Dev.Pro",
+      "companyDomain": "dev.pro",
+      "location": "São Paulo, Brazil",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T11:12:55.000Z",
+      "firstIndexedAt": "2026-11-29T02:35:25.337Z",
+      "url": "https://www.dreamworkhq.com/job/b1ea8ec5-6dff-4e40-88ad-be1880c1ba12?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "f331e4ad-1233-4e8f-8b58-bc6c69b59a6f",
+      "title": "Frontend Developer (Senior) IT Developer",
+      "company": "Nordea",
+      "companyDomain": "nordea.no",
+      "location": "Warsaw, Poland",
+      "remoteType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T21:58:46.000Z",
+      "firstIndexedAt": "2026-11-29T02:35:08.397Z",
+      "url": "https://www.dreamworkhq.com/job/f331e4ad-1233-4e8f-8b58-bc6c69b59a6f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "54a2d950-2892-4607-9f56-cd2c7fbc2909",
+      "title": "Fullstack Developer II, Software (C#/React)",
+      "company": "SourceStack",
+      "companyDomain": "sherweb.com",
+      "location": "Malleshwaram, Karnataka, 560003, India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T04:53:54.000Z",
+      "firstIndexedAt": "2026-11-29T02:34:16.597Z",
+      "url": "https://www.dreamworkhq.com/job/54a2d950-2892-4607-9f56-cd2c7fbc2909?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "3cbf97dc-aa59-497e-a543-3604a48b71a3",
+      "title": "Junior Front End Developer",
+      "company": "AS Watson Group",
+      "companyDomain": "kruidvat.nl",
+      "location": "TPS",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T08:17:30.000Z",
+      "firstIndexedAt": "2026-11-29T02:32:02.575Z",
+      "url": "https://www.dreamworkhq.com/job/3cbf97dc-aa59-497e-a543-3604a48b71a3?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "e0258629-c699-4eee-9c09-5c69d16c293f",
+      "title": "Senior Frontend Developer",
+      "company": "Sopra Steria",
+      "companyDomain": "soprasteria.no",
+      "location": "Ringwade 1, 3439 LM Nieuwegein, Nederland",
+      "remoteType": "hybrid",
+      "salaryMin": 61000,
+      "salaryMax": 61000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T10:39:59.000Z",
+      "firstIndexedAt": "2026-11-29T02:30:55.064Z",
+      "url": "https://www.dreamworkhq.com/job/e0258629-c699-4eee-9c09-5c69d16c293f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "ce688de4-9f11-4823-8c70-eb5730e97e05",
+      "title": "SPT | Solution Architect - Frontend (Web)",
+      "company": "Collaboration Better The World",
+      "companyDomain": "cbtw.com",
+      "location": null,
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2024-11-29T15:45:37.071Z",
+      "firstIndexedAt": "2026-11-29T01:00:49.910Z",
+      "url": "https://www.dreamworkhq.com/job/ce688de4-9f11-4823-8c70-eb5730e97e05?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "a5b4f442-6701-4b92-b489-f06fb67b22a5",
+      "title": "Software Engineer - Frontend",
+      "company": "Endra",
+      "companyDomain": "endra.com",
+      "location": "Stockholm",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-28T12:33:46.744Z",
+      "firstIndexedAt": "2026-11-28T15:45:55.123Z",
+      "url": "https://www.dreamworkhq.com/job/a5b4f442-6701-4b92-b489-f06fb67b22a5?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
     {
       "id": "24069890-6a64-4de6-9c38-5dc9c630bf4a",
       "title": "Software Engineer - Frontend",
@@ -33,21 +258,6 @@
       "postedAt": "2026-11-28T12:39:57.068Z",
       "firstIndexedAt": "2026-11-28T15:45:55.123Z",
       "url": "https://www.dreamworkhq.com/job/e2b94dc9-7e2f-44d3-9e7d-0f289eb0fa23?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "a5b4f442-6701-4b92-b489-f06fb67b22a5",
-      "title": "Software Engineer - Frontend",
-      "company": "Endra",
-      "companyDomain": "endra.com",
-      "location": "Stockholm",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-28T12:33:46.744Z",
-      "firstIndexedAt": "2026-11-28T15:45:55.123Z",
-      "url": "https://www.dreamworkhq.com/job/a5b4f442-6701-4b92-b489-f06fb67b22a5?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "726072cf-c232-4556-a3b2-41ae8579855c",
@@ -245,21 +455,6 @@
       "url": "https://www.dreamworkhq.com/job/b725324b-7ac7-4429-a5b4-9afc1a296421?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "a99e14d1-c522-4821-9de2-e00071828023",
-      "title": "React.js Developer",
-      "company": "CloudLIMS",
-      "companyDomain": "cloudlims.com",
-      "location": "Indore, Madhya Pradesh, 452010, India",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T02:53:51.000Z",
-      "firstIndexedAt": "2026-11-28T02:34:51.547Z",
-      "url": "https://www.dreamworkhq.com/job/a99e14d1-c522-4821-9de2-e00071828023?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "b3374ac3-25ea-4935-88b4-40925c332591",
       "title": "Cloud Software Engineer 3 - (ReactJS, Python, AWS)",
       "company": "Akina",
@@ -273,6 +468,21 @@
       "postedAt": "2026-11-27T18:26:15.000Z",
       "firstIndexedAt": "2026-11-28T02:34:51.547Z",
       "url": "https://www.dreamworkhq.com/job/b3374ac3-25ea-4935-88b4-40925c332591?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "a99e14d1-c522-4821-9de2-e00071828023",
+      "title": "React.js Developer",
+      "company": "CloudLIMS",
+      "companyDomain": "cloudlims.com",
+      "location": "Indore, Madhya Pradesh, 452010, India",
+      "remoteType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-27T02:53:51.000Z",
+      "firstIndexedAt": "2026-11-28T02:34:51.547Z",
+      "url": "https://www.dreamworkhq.com/job/a99e14d1-c522-4821-9de2-e00071828023?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "c471255b-0aee-4d46-9794-117daa938f03",
@@ -650,21 +860,6 @@
       "url": "https://www.dreamworkhq.com/job/101e15bc-3bd3-47ed-9109-a3759c79184e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "b2431724-b75a-4b69-8d5a-36032a78fd47",
-      "title": "Frontend Engineer",
-      "company": "Fuku",
-      "companyDomain": "fastgig.sg",
-      "location": "Singapore, Singapore, Singapore",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-02-27T00:00:00.000Z",
-      "firstIndexedAt": "2026-11-27T16:05:31.272Z",
-      "url": "https://www.dreamworkhq.com/job/b2431724-b75a-4b69-8d5a-36032a78fd47?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "d0af2004-f0fd-466e-84de-0ba37b9446b9",
       "title": "Senior Frontend Engineer",
       "company": "Fuku",
@@ -678,6 +873,21 @@
       "postedAt": "2026-02-24T00:00:00.000Z",
       "firstIndexedAt": "2026-11-27T16:05:31.272Z",
       "url": "https://www.dreamworkhq.com/job/d0af2004-f0fd-466e-84de-0ba37b9446b9?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "b2431724-b75a-4b69-8d5a-36032a78fd47",
+      "title": "Frontend Engineer",
+      "company": "Fuku",
+      "companyDomain": "fastgig.sg",
+      "location": "Singapore, Singapore, Singapore",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-02-27T00:00:00.000Z",
+      "firstIndexedAt": "2026-11-27T16:05:31.272Z",
+      "url": "https://www.dreamworkhq.com/job/b2431724-b75a-4b69-8d5a-36032a78fd47?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "8cd2d27f-6d4f-4d58-9484-e0fd08eb41a5",
@@ -765,7 +975,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-28T05:17:57.170Z",
+      "postedAt": "2026-11-28T05:32:10.069Z",
       "firstIndexedAt": "2026-11-27T14:35:06.607Z",
       "url": "https://www.dreamworkhq.com/job/f5b1908f-e980-423d-bbfa-08d9264b45eb?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -780,7 +990,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-27T08:34:08.409Z",
+      "postedAt": "2026-11-27T20:47:31.477Z",
       "firstIndexedAt": "2026-11-27T13:03:48.423Z",
       "url": "https://www.dreamworkhq.com/job/a9d2e467-0f18-47fa-89d4-5075d0241dcc?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -995,21 +1205,6 @@
       "url": "https://www.dreamworkhq.com/job/8403e7e8-4683-40b1-9551-d56656d3fa2c?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "fb2be7e4-ded9-4e33-8c1d-84e4c3ca3e42",
-      "title": "Senior Frontend Engineer",
-      "company": "LastPass",
-      "companyDomain": "lastpass.com",
-      "location": "Remote - Hungary",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T12:00:21.000Z",
-      "firstIndexedAt": "2026-11-27T04:27:33.744Z",
-      "url": "https://www.dreamworkhq.com/job/fb2be7e4-ded9-4e33-8c1d-84e4c3ca3e42?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "60b1b3d8-2cd0-4c7d-8620-08e08289cd2a",
       "title": "Senior Frontend Engineer",
       "company": "LastPass",
@@ -1023,6 +1218,21 @@
       "postedAt": "2026-11-26T12:00:20.000Z",
       "firstIndexedAt": "2026-11-27T04:27:33.744Z",
       "url": "https://www.dreamworkhq.com/job/60b1b3d8-2cd0-4c7d-8620-08e08289cd2a?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "fb2be7e4-ded9-4e33-8c1d-84e4c3ca3e42",
+      "title": "Senior Frontend Engineer",
+      "company": "LastPass",
+      "companyDomain": "lastpass.com",
+      "location": "Remote - Hungary",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T12:00:21.000Z",
+      "firstIndexedAt": "2026-11-27T04:27:33.744Z",
+      "url": "https://www.dreamworkhq.com/job/fb2be7e4-ded9-4e33-8c1d-84e4c3ca3e42?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "d1e650d1-d8d8-40a5-8eeb-1ee4ac72d8b4",
@@ -1520,21 +1730,6 @@
       "url": "https://www.dreamworkhq.com/job/a5f3a63d-8dc5-422f-a6f6-812267dd69bb?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "7c57938c-9fa3-4847-ba82-697dacaf64c0",
-      "title": "Front-End Architect (React / Next.js)",
-      "company": "Accenture",
-      "companyDomain": "accenture.com",
-      "location": "Heredia",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T16:30:51.873Z",
-      "firstIndexedAt": "2026-11-26T21:34:43.841Z",
-      "url": "https://www.dreamworkhq.com/job/7c57938c-9fa3-4847-ba82-697dacaf64c0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "35929aa3-f5d5-47ab-9ccb-18a2db0df584",
       "title": "Senior Front-End Engineer (Web & React Native)",
       "company": "Accenture",
@@ -1545,9 +1740,24 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T16:30:51.873Z",
+      "postedAt": "2026-11-26T18:56:21.593Z",
       "firstIndexedAt": "2026-11-26T21:34:43.841Z",
       "url": "https://www.dreamworkhq.com/job/35929aa3-f5d5-47ab-9ccb-18a2db0df584?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "7c57938c-9fa3-4847-ba82-697dacaf64c0",
+      "title": "Front-End Architect (React / Next.js)",
+      "company": "Accenture",
+      "companyDomain": "accenture.com",
+      "location": "Heredia",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:56:21.593Z",
+      "firstIndexedAt": "2026-11-26T21:34:43.841Z",
+      "url": "https://www.dreamworkhq.com/job/7c57938c-9fa3-4847-ba82-697dacaf64c0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "1f9cd810-36aa-4416-bbf8-63eaa13f9064",
@@ -1560,24 +1770,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T16:30:51.873Z",
+      "postedAt": "2026-11-26T18:56:21.593Z",
       "firstIndexedAt": "2026-11-26T21:34:43.841Z",
       "url": "https://www.dreamworkhq.com/job/1f9cd810-36aa-4416-bbf8-63eaa13f9064?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "8a569f4e-484c-415f-a7ce-89eeb1413758",
-      "title": "Senior Front-End Engineer",
-      "company": "Accenture",
-      "companyDomain": "accenture.com",
-      "location": "Heredia",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T16:30:51.873Z",
-      "firstIndexedAt": "2026-11-26T21:34:43.841Z",
-      "url": "https://www.dreamworkhq.com/job/8a569f4e-484c-415f-a7ce-89eeb1413758?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "5519ce16-4f7d-45b2-a857-fe318641dae3",
@@ -1590,9 +1785,24 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T16:30:51.873Z",
+      "postedAt": "2026-11-26T18:56:21.593Z",
       "firstIndexedAt": "2026-11-26T21:34:43.841Z",
       "url": "https://www.dreamworkhq.com/job/5519ce16-4f7d-45b2-a857-fe318641dae3?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "8a569f4e-484c-415f-a7ce-89eeb1413758",
+      "title": "Senior Front-End Engineer",
+      "company": "Accenture",
+      "companyDomain": "accenture.com",
+      "location": "Heredia",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:56:21.593Z",
+      "firstIndexedAt": "2026-11-26T21:34:43.841Z",
+      "url": "https://www.dreamworkhq.com/job/8a569f4e-484c-415f-a7ce-89eeb1413758?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "090b282c-c787-4ef0-b8d2-03d242977068",
@@ -1665,7 +1875,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T16:30:51.874Z",
+      "postedAt": "2026-11-26T18:56:21.594Z",
       "firstIndexedAt": "2026-11-26T18:58:52.429Z",
       "url": "https://www.dreamworkhq.com/job/3ded642d-4553-43b6-8c44-d7ad59ba5676?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -1695,7 +1905,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T16:30:51.873Z",
+      "postedAt": "2026-11-26T18:56:21.593Z",
       "firstIndexedAt": "2026-11-26T18:58:24.775Z",
       "url": "https://www.dreamworkhq.com/job/52727769-a0ff-45a2-bba8-25da24f10493?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -1725,7 +1935,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T02:07:35.898Z",
+      "postedAt": "2026-11-27T02:16:32.721Z",
       "firstIndexedAt": "2026-11-26T18:34:11.513Z",
       "url": "https://www.dreamworkhq.com/job/27ca963a-c2fa-42d8-880a-c73a1b8e8225?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -1800,7 +2010,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T10:50:03.533Z",
+      "postedAt": "2026-11-26T23:05:05.543Z",
       "firstIndexedAt": "2026-11-26T17:27:53.588Z",
       "url": "https://www.dreamworkhq.com/job/2328f507-bdf3-4a57-b872-25a7955db46e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -2030,7 +2240,7 @@
       "url": "https://www.dreamworkhq.com/job/d893e942-db1f-4941-95b1-46b46f253a15?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "54f6987e-a75b-484f-9e53-f9ba2520959b",
+      "id": "18a0f617-eebc-47ee-98b2-237c26a900c0",
       "title": "Angular Frontend Engineer",
       "company": "Capgemini",
       "companyDomain": "capgemini.com",
@@ -2042,7 +2252,7 @@
       "aiRoleKind": "non_ai",
       "postedAt": "2026-11-26T00:00:00.000Z",
       "firstIndexedAt": "2026-11-26T13:32:05.428Z",
-      "url": "https://www.dreamworkhq.com/job/54f6987e-a75b-484f-9e53-f9ba2520959b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "url": "https://www.dreamworkhq.com/job/18a0f617-eebc-47ee-98b2-237c26a900c0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "05ac37ec-4be0-4e85-8879-3bc4718f0009",
@@ -2090,6 +2300,21 @@
       "url": "https://www.dreamworkhq.com/job/e3f1e46b-a3a4-4479-b487-cf3875d89bd1?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
+      "id": "83f5ca16-c321-4535-ab8f-d85e2830e21d",
+      "title": "Staff Front-End Software Engineer - VC Backed Startups",
+      "company": "SignalFire",
+      "companyDomain": "signalfire.com",
+      "location": "Remote - No Preference",
+      "remoteType": "remote",
+      "salaryMin": 170000,
+      "salaryMax": 250000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-17T07:14:47.500Z",
+      "firstIndexedAt": "2026-11-26T12:35:16.217Z",
+      "url": "https://www.dreamworkhq.com/job/83f5ca16-c321-4535-ab8f-d85e2830e21d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
       "id": "ea680263-2d0d-434e-b4e9-62f56bed95a7",
       "title": "Staff Front-End Software Engineer - VC Backed Startups",
       "company": "SignalFire",
@@ -2103,21 +2328,6 @@
       "postedAt": "2026-11-17T07:14:37.110Z",
       "firstIndexedAt": "2026-11-26T12:35:16.217Z",
       "url": "https://www.dreamworkhq.com/job/ea680263-2d0d-434e-b4e9-62f56bed95a7?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "d7ade8ea-166e-4b5d-8cda-f627f459635d",
-      "title": "Founding Front-End Software Engineer (Senior/Staff) - VC Backed Startups",
-      "company": "SignalFire",
-      "companyDomain": "signalfire.com",
-      "location": "Bay Area - Hybrid",
-      "remoteType": "hybrid",
-      "salaryMin": 170000,
-      "salaryMax": 250000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T07:13:47.133Z",
-      "firstIndexedAt": "2026-11-26T12:35:16.217Z",
-      "url": "https://www.dreamworkhq.com/job/d7ade8ea-166e-4b5d-8cda-f627f459635d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "b0041988-463a-4aee-a989-ece783c01f66",
@@ -2135,19 +2345,19 @@
       "url": "https://www.dreamworkhq.com/job/b0041988-463a-4aee-a989-ece783c01f66?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "83f5ca16-c321-4535-ab8f-d85e2830e21d",
-      "title": "Staff Front-End Software Engineer - VC Backed Startups",
+      "id": "d7ade8ea-166e-4b5d-8cda-f627f459635d",
+      "title": "Founding Front-End Software Engineer (Senior/Staff) - VC Backed Startups",
       "company": "SignalFire",
       "companyDomain": "signalfire.com",
-      "location": "Remote - No Preference",
-      "remoteType": "remote",
+      "location": "Bay Area - Hybrid",
+      "remoteType": "hybrid",
       "salaryMin": 170000,
       "salaryMax": 250000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T07:14:47.500Z",
+      "postedAt": "2026-11-17T07:13:47.133Z",
       "firstIndexedAt": "2026-11-26T12:35:16.217Z",
-      "url": "https://www.dreamworkhq.com/job/83f5ca16-c321-4535-ab8f-d85e2830e21d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "url": "https://www.dreamworkhq.com/job/d7ade8ea-166e-4b5d-8cda-f627f459635d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "3dd2a921-2a19-49ae-b928-fde5effbb702",
@@ -2235,7 +2445,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T05:17:58.433Z",
+      "postedAt": "2026-11-27T05:32:11.559Z",
       "firstIndexedAt": "2026-11-26T11:45:56.421Z",
       "url": "https://www.dreamworkhq.com/job/afa65369-77eb-4a0d-914b-327fb73b6389?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -2330,21 +2540,6 @@
       "url": "https://www.dreamworkhq.com/job/6264a11a-4348-48bf-89c6-f1000272fb57?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "2a850799-d6f7-4594-98b2-0ba563e1231f",
-      "title": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java, Angular / React and GenAI)",
-      "company": "Visa",
-      "companyDomain": "visa.com",
-      "location": "IN - Bengaluru, India",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T07:02:44.043Z",
-      "firstIndexedAt": "2026-11-26T10:22:29.569Z",
-      "url": "https://www.dreamworkhq.com/job/2a850799-d6f7-4594-98b2-0ba563e1231f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "fcb2ee21-ec53-427f-a9cb-fb9b204e5fa2",
       "title": "SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java, Angular / React and GenAI)",
       "company": "Visa",
@@ -2355,9 +2550,24 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T07:02:43.769Z",
+      "postedAt": "2026-11-26T19:17:05.086Z",
       "firstIndexedAt": "2026-11-26T10:22:29.569Z",
       "url": "https://www.dreamworkhq.com/job/fcb2ee21-ec53-427f-a9cb-fb9b204e5fa2?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "2a850799-d6f7-4594-98b2-0ba563e1231f",
+      "title": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java, Angular / React and GenAI)",
+      "company": "Visa",
+      "companyDomain": "visa.com",
+      "location": "IN - Bengaluru, India",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T19:17:05.175Z",
+      "firstIndexedAt": "2026-11-26T10:22:29.569Z",
+      "url": "https://www.dreamworkhq.com/job/2a850799-d6f7-4594-98b2-0ba563e1231f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "331b3a1e-8a9a-4a43-ad08-9c785d9169ef",
@@ -2370,7 +2580,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T04:30:59.700Z",
+      "postedAt": "2026-11-26T11:00:58.108Z",
       "firstIndexedAt": "2026-11-26T10:18:32.014Z",
       "url": "https://www.dreamworkhq.com/job/331b3a1e-8a9a-4a43-ad08-9c785d9169ef?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -2400,7 +2610,7 @@
       "salaryMax": 134400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T15:47:46.986Z",
+      "postedAt": "2026-11-25T16:03:48.033Z",
       "firstIndexedAt": "2026-11-26T08:49:36.105Z",
       "url": "https://www.dreamworkhq.com/job/06821fdd-84cf-49c6-9ff9-c9e99a6cb854?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -2460,7 +2670,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T00:00:00.000Z",
+      "postedAt": "2026-11-29T00:00:00.000Z",
       "firstIndexedAt": "2026-11-26T07:50:24.956Z",
       "url": "https://www.dreamworkhq.com/job/79114d9f-61a6-4ce6-9079-74e3f0cd746d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -2555,7 +2765,7 @@
       "url": "https://www.dreamworkhq.com/job/065c5456-a049-4dfb-8086-e7a1c85fa7bd?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "6bda298c-8a2b-4a3d-874c-b63b8f60efd5",
+      "id": "9d5788d2-b6d3-4fd1-840c-9d0243479989",
       "title": "Senior Front-End Developer",
       "company": "LabourNet",
       "companyDomain": "labournet.co.za",
@@ -2565,9 +2775,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-07-30T11:27:39.484Z",
+      "postedAt": "2026-10-22T09:32:02.750Z",
       "firstIndexedAt": "2026-11-26T07:30:13.853Z",
-      "url": "https://www.dreamworkhq.com/job/6bda298c-8a2b-4a3d-874c-b63b8f60efd5?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "url": "https://www.dreamworkhq.com/job/9d5788d2-b6d3-4fd1-840c-9d0243479989?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "0cc12523-266f-4e40-99c6-43b5dfad0c88",
@@ -2580,7 +2790,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T15:31:05.565Z",
+      "postedAt": "2026-11-25T15:50:07.377Z",
       "firstIndexedAt": "2026-11-26T07:09:54.537Z",
       "url": "https://www.dreamworkhq.com/job/0cc12523-266f-4e40-99c6-43b5dfad0c88?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -2660,19 +2870,19 @@
       "url": "https://www.dreamworkhq.com/job/d8ac7bd2-f3e6-4744-9404-ea7fef7df55a?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "432192af-ee3c-409e-913e-657d150a33b0",
+      "id": "8598a292-6c5d-4b46-ac4e-37f7bbf937ae",
       "title": "Javascript Developer",
       "company": "Business Changers",
       "companyDomain": "businesschangers.it",
-      "location": "Milan, Lombardy, Italy",
-      "remoteType": null,
+      "location": "Rome, Lazio, Italy",
+      "remoteType": "hybrid",
       "salaryMin": 29000,
-      "salaryMax": 37000,
+      "salaryMax": 39000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-21T15:02:46.651Z",
+      "postedAt": "2026-09-21T15:06:57.248Z",
       "firstIndexedAt": "2026-11-26T06:47:35.274Z",
-      "url": "https://www.dreamworkhq.com/job/432192af-ee3c-409e-913e-657d150a33b0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "url": "https://www.dreamworkhq.com/job/8598a292-6c5d-4b46-ac4e-37f7bbf937ae?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "0d37571f-31d0-404b-b219-9fe79c049bb8",
@@ -2690,19 +2900,19 @@
       "url": "https://www.dreamworkhq.com/job/0d37571f-31d0-404b-b219-9fe79c049bb8?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "8598a292-6c5d-4b46-ac4e-37f7bbf937ae",
+      "id": "432192af-ee3c-409e-913e-657d150a33b0",
       "title": "Javascript Developer",
       "company": "Business Changers",
       "companyDomain": "businesschangers.it",
-      "location": "Rome, Lazio, Italy",
-      "remoteType": "hybrid",
+      "location": "Milan, Lombardy, Italy",
+      "remoteType": null,
       "salaryMin": 29000,
-      "salaryMax": 39000,
+      "salaryMax": 37000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-21T15:06:57.248Z",
+      "postedAt": "2026-09-21T15:02:46.651Z",
       "firstIndexedAt": "2026-11-26T06:47:35.274Z",
-      "url": "https://www.dreamworkhq.com/job/8598a292-6c5d-4b46-ac4e-37f7bbf937ae?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "url": "https://www.dreamworkhq.com/job/432192af-ee3c-409e-913e-657d150a33b0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "8fe96fad-de6d-44a3-9eac-bed0bfb3cb9e",
@@ -3560,21 +3770,6 @@
       "url": "https://www.dreamworkhq.com/job/76c17273-1a73-43ea-b579-1428c8b11369?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "ad9e23f9-3f8e-43b1-b4f9-521c293f83fb",
-      "title": "Lead Software Engineer, Integrations (TypeScript)",
-      "company": "Vocca",
-      "companyDomain": "vocca.com",
-      "location": "Paris",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-09T08:29:20.798Z",
-      "firstIndexedAt": "2026-11-26T00:31:27.988Z",
-      "url": "https://www.dreamworkhq.com/job/ad9e23f9-3f8e-43b1-b4f9-521c293f83fb?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "efd94607-929c-473d-b23e-f3a73fcb7399",
       "title": "Product Engineer (TypeScript)",
       "company": "Vocca",
@@ -3588,6 +3783,21 @@
       "postedAt": "2026-11-13T10:19:37.603Z",
       "firstIndexedAt": "2026-11-26T00:31:27.988Z",
       "url": "https://www.dreamworkhq.com/job/efd94607-929c-473d-b23e-f3a73fcb7399?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "ad9e23f9-3f8e-43b1-b4f9-521c293f83fb",
+      "title": "Lead Software Engineer, Integrations (TypeScript)",
+      "company": "Vocca",
+      "companyDomain": "vocca.com",
+      "location": "Paris",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-09T08:29:20.798Z",
+      "firstIndexedAt": "2026-11-26T00:31:27.988Z",
+      "url": "https://www.dreamworkhq.com/job/ad9e23f9-3f8e-43b1-b4f9-521c293f83fb?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "e117e4a7-e177-4d1b-b921-f0f214fb1e8f",
@@ -3935,21 +4145,6 @@
       "url": "https://www.dreamworkhq.com/job/0bdb8cab-26f0-4b56-8e4f-32b580207b83?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "ba142031-e25c-4b6c-a7c9-f7336afe2314",
-      "title": "Senior Fullstack Developer (Node.js React)",
-      "company": "Future Processing Ukraine",
-      "companyDomain": "futureprocessing.com",
-      "location": "Gliwice",
-      "remoteType": null,
-      "salaryMin": 53000,
-      "salaryMax": 86000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2025-10-02T14:02:21.869Z",
-      "firstIndexedAt": "2026-11-25T23:30:30.356Z",
-      "url": "https://www.dreamworkhq.com/job/ba142031-e25c-4b6c-a7c9-f7336afe2314?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "b7b1a04e-5963-4ae6-9f1e-3a4172cc2598",
       "title": "Senior Frontend Engineer - Web3 Wallet",
       "company": "Binance",
@@ -4280,21 +4475,6 @@
       "url": "https://www.dreamworkhq.com/job/70aa5ad9-36e9-4a2e-b204-abc2bcf57647?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "0e937a63-a77c-44be-ac89-c44af89a6665",
-      "title": "Engenheiro(a) de Software Frontend Pleno a Sênior (React) | IT BTG Empresas",
-      "company": "BTG Pactual",
-      "companyDomain": "btgpactual.com",
-      "location": "São Paulo",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-05-19T17:38:08.000Z",
-      "firstIndexedAt": "2026-11-25T22:32:17.795Z",
-      "url": "https://www.dreamworkhq.com/job/0e937a63-a77c-44be-ac89-c44af89a6665?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "42815b28-e9f8-48cb-b400-6bc378e73504",
       "title": "Analista/Desenvolvedor(a) Full Stack Sênior — React e Python",
       "company": "BTG Pactual",
@@ -4308,6 +4488,21 @@
       "postedAt": "2026-10-23T20:20:25.000Z",
       "firstIndexedAt": "2026-11-25T22:32:17.795Z",
       "url": "https://www.dreamworkhq.com/job/42815b28-e9f8-48cb-b400-6bc378e73504?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "0e937a63-a77c-44be-ac89-c44af89a6665",
+      "title": "Engenheiro(a) de Software Frontend Pleno a Sênior (React) | IT BTG Empresas",
+      "company": "BTG Pactual",
+      "companyDomain": "btgpactual.com",
+      "location": "São Paulo",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-05-19T17:38:08.000Z",
+      "firstIndexedAt": "2026-11-25T22:32:17.795Z",
+      "url": "https://www.dreamworkhq.com/job/0e937a63-a77c-44be-ac89-c44af89a6665?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "51acd82b-0be5-4cc1-b976-6936012025d3",
@@ -4325,34 +4520,19 @@
       "url": "https://www.dreamworkhq.com/job/51acd82b-0be5-4cc1-b976-6936012025d3?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "04171f01-104e-44ef-a955-65e1ef785f06",
-      "title": "Frontend Developer",
-      "company": "Toss",
-      "companyDomain": "toss.com",
-      "location": "Seoul",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2022-09-15T06:41:27.000Z",
-      "firstIndexedAt": "2026-11-25T22:32:06.189Z",
-      "url": "https://www.dreamworkhq.com/job/04171f01-104e-44ef-a955-65e1ef785f06?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "a14cc77e-4915-483e-b1a6-8dcd6db39010",
+      "id": "90c46e94-9200-4b36-8071-df96aaf2a510",
       "title": "프론트엔드 개발자 (Frontend Developer)",
       "company": "Toss",
       "companyDomain": "toss.com",
       "location": "Seoul",
-      "remoteType": null,
+      "remoteType": "onsite",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2020-05-21T13:37:16.000Z",
+      "postedAt": "2024-06-18T01:00:57.000Z",
       "firstIndexedAt": "2026-11-25T22:32:06.189Z",
-      "url": "https://www.dreamworkhq.com/job/a14cc77e-4915-483e-b1a6-8dcd6db39010?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "url": "https://www.dreamworkhq.com/job/90c46e94-9200-4b36-8071-df96aaf2a510?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "f538d653-b011-42a1-9914-eaa9ad9628b5",
@@ -4368,6 +4548,36 @@
       "postedAt": "2022-05-18T04:57:32.000Z",
       "firstIndexedAt": "2026-11-25T22:32:06.189Z",
       "url": "https://www.dreamworkhq.com/job/f538d653-b011-42a1-9914-eaa9ad9628b5?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "04171f01-104e-44ef-a955-65e1ef785f06",
+      "title": "Frontend Developer",
+      "company": "Toss",
+      "companyDomain": "toss.com",
+      "location": "Seoul",
+      "remoteType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2022-09-15T06:41:27.000Z",
+      "firstIndexedAt": "2026-11-25T22:32:06.189Z",
+      "url": "https://www.dreamworkhq.com/job/04171f01-104e-44ef-a955-65e1ef785f06?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "110bcef0-9d69-40ff-b661-827b8cd99fea",
+      "title": "Frontend Developer (Product)",
+      "company": "Toss",
+      "companyDomain": "toss.com",
+      "location": "Seoul",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2023-05-22T06:06:17.000Z",
+      "firstIndexedAt": "2026-11-25T22:32:06.189Z",
+      "url": "https://www.dreamworkhq.com/job/110bcef0-9d69-40ff-b661-827b8cd99fea?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "8921c6e5-33ef-4f4b-b043-88b3bbf67ee7",
@@ -4400,21 +4610,6 @@
       "url": "https://www.dreamworkhq.com/job/9853713f-363a-483f-94fb-607ea6a37100?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "110bcef0-9d69-40ff-b661-827b8cd99fea",
-      "title": "Frontend Developer (Product)",
-      "company": "Toss",
-      "companyDomain": "toss.com",
-      "location": "Seoul",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2023-05-22T06:06:17.000Z",
-      "firstIndexedAt": "2026-11-25T22:32:06.189Z",
-      "url": "https://www.dreamworkhq.com/job/110bcef0-9d69-40ff-b661-827b8cd99fea?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "4a5cd9d7-8503-484d-8ff7-2c35497b9c76",
       "title": "Principal Full-Stack Developer (Must: Java & React)",
       "company": "Santex",
@@ -4445,21 +4640,6 @@
       "url": "https://www.dreamworkhq.com/job/aeacde6f-dcf0-4f92-92a9-f181b03199c4?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "6d8f05f8-3c81-4849-96d7-efe523855ad9",
-      "title": "Frontend Engineer - Cognitive Twin (Mensch)",
-      "company": "Neura Robotics",
-      "companyDomain": "neura-robotics.com",
-      "location": "Metzingen / Riederich",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-21T17:34:15.147Z",
-      "firstIndexedAt": "2026-11-25T22:31:37.367Z",
-      "url": "https://www.dreamworkhq.com/job/6d8f05f8-3c81-4849-96d7-efe523855ad9?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "fd598ab3-6334-4ec5-96c6-daef90453cab",
       "title": "Frontend Engineer - Cognitive Twin (human)",
       "company": "Neura Robotics",
@@ -4475,8 +4655,8 @@
       "url": "https://www.dreamworkhq.com/job/fd598ab3-6334-4ec5-96c6-daef90453cab?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "88d54c97-68a5-489b-9b09-3996ab8c3e69",
-      "title": "Frontend Architect (human)",
+      "id": "6d8f05f8-3c81-4849-96d7-efe523855ad9",
+      "title": "Frontend Engineer - Cognitive Twin (Mensch)",
       "company": "Neura Robotics",
       "companyDomain": "neura-robotics.com",
       "location": "Metzingen / Riederich",
@@ -4485,9 +4665,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T15:40:00.183Z",
-      "firstIndexedAt": "2026-11-25T22:31:11.220Z",
-      "url": "https://www.dreamworkhq.com/job/88d54c97-68a5-489b-9b09-3996ab8c3e69?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "postedAt": "2026-10-21T17:34:15.147Z",
+      "firstIndexedAt": "2026-11-25T22:31:37.367Z",
+      "url": "https://www.dreamworkhq.com/job/6d8f05f8-3c81-4849-96d7-efe523855ad9?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "40ce54f1-8e8e-44b5-95fb-0f882608bb49",
@@ -4503,6 +4683,21 @@
       "postedAt": "2026-11-17T15:40:02.683Z",
       "firstIndexedAt": "2026-11-25T22:31:11.220Z",
       "url": "https://www.dreamworkhq.com/job/40ce54f1-8e8e-44b5-95fb-0f882608bb49?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "88d54c97-68a5-489b-9b09-3996ab8c3e69",
+      "title": "Frontend Architect (human)",
+      "company": "Neura Robotics",
+      "companyDomain": "neura-robotics.com",
+      "location": "Metzingen / Riederich",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-17T15:40:00.183Z",
+      "firstIndexedAt": "2026-11-25T22:31:11.220Z",
+      "url": "https://www.dreamworkhq.com/job/88d54c97-68a5-489b-9b09-3996ab8c3e69?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "36becf42-8b0c-42ab-af10-d28ef90d11e4",
@@ -4535,21 +4730,6 @@
       "url": "https://www.dreamworkhq.com/job/6561842c-b7c8-4c87-86a9-8434049cca88?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "244a44f6-f00c-490b-bfaf-9d69138fb076",
-      "title": "Senior Frontend Engineer",
-      "company": "US Mobile",
-      "companyDomain": "usmobile.com",
-      "location": "Toronto",
-      "remoteType": null,
-      "salaryMin": 98000,
-      "salaryMax": 127000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T17:55:39.835Z",
-      "firstIndexedAt": "2026-11-25T22:30:35.638Z",
-      "url": "https://www.dreamworkhq.com/job/244a44f6-f00c-490b-bfaf-9d69138fb076?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "1978aedd-85b1-4fb6-8180-d9454667db83",
       "title": "Frontend Engineer",
       "company": "US Mobile",
@@ -4565,21 +4745,6 @@
       "url": "https://www.dreamworkhq.com/job/1978aedd-85b1-4fb6-8180-d9454667db83?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "27e9ebfc-3f38-442c-a382-7b422d51f277",
-      "title": "Principal Frontend Engineer",
-      "company": "US Mobile",
-      "companyDomain": "usmobile.com",
-      "location": "Toronto",
-      "remoteType": null,
-      "salaryMin": 134000,
-      "salaryMax": 155000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T18:02:07.071Z",
-      "firstIndexedAt": "2026-11-25T22:30:35.638Z",
-      "url": "https://www.dreamworkhq.com/job/27e9ebfc-3f38-442c-a382-7b422d51f277?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "804656fa-de80-4b7e-a51c-bcbb32b6722a",
       "title": "Staff Frontend Engineer",
       "company": "US Mobile",
@@ -4593,6 +4758,36 @@
       "postedAt": "2026-07-14T17:25:49.066Z",
       "firstIndexedAt": "2026-11-25T22:30:35.638Z",
       "url": "https://www.dreamworkhq.com/job/804656fa-de80-4b7e-a51c-bcbb32b6722a?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "244a44f6-f00c-490b-bfaf-9d69138fb076",
+      "title": "Senior Frontend Engineer",
+      "company": "US Mobile",
+      "companyDomain": "usmobile.com",
+      "location": "Toronto",
+      "remoteType": null,
+      "salaryMin": 98000,
+      "salaryMax": 127000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-24T17:55:39.835Z",
+      "firstIndexedAt": "2026-11-25T22:30:35.638Z",
+      "url": "https://www.dreamworkhq.com/job/244a44f6-f00c-490b-bfaf-9d69138fb076?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "27e9ebfc-3f38-442c-a382-7b422d51f277",
+      "title": "Principal Frontend Engineer",
+      "company": "US Mobile",
+      "companyDomain": "usmobile.com",
+      "location": "Toronto",
+      "remoteType": null,
+      "salaryMin": 134000,
+      "salaryMax": 155000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-24T18:02:07.071Z",
+      "firstIndexedAt": "2026-11-25T22:30:35.638Z",
+      "url": "https://www.dreamworkhq.com/job/27e9ebfc-3f38-442c-a382-7b422d51f277?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "b009bfdd-8d6e-4d11-b4b3-e2728e296c55",
@@ -4655,21 +4850,6 @@
       "url": "https://www.dreamworkhq.com/job/3395eba0-6d4c-4e17-96b0-15a5b8da9363?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "5f2366e5-46fb-4769-b182-634b209c4ce0",
-      "title": "Staff Mobile Engineer - React Native (x/f/m)",
-      "company": "Doctolib",
-      "companyDomain": "doctolib.com",
-      "location": "Paris",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2025-11-04T14:22:00.756Z",
-      "firstIndexedAt": "2026-11-25T22:16:04.557Z",
-      "url": "https://www.dreamworkhq.com/job/5f2366e5-46fb-4769-b182-634b209c4ce0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "4dec548e-353d-481e-8d9e-a812de9ea2a6",
       "title": "Software Engineer Fullstack Kotlin / React (x/f/m)",
       "company": "Doctolib",
@@ -4698,6 +4878,21 @@
       "postedAt": "2026-11-24T13:44:51.846Z",
       "firstIndexedAt": "2026-11-25T22:16:04.557Z",
       "url": "https://www.dreamworkhq.com/job/960ac122-b595-4c91-982e-ccd7c9f54bd0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "5f2366e5-46fb-4769-b182-634b209c4ce0",
+      "title": "Staff Mobile Engineer - React Native (x/f/m)",
+      "company": "Doctolib",
+      "companyDomain": "doctolib.com",
+      "location": "Paris",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2025-11-04T14:22:00.756Z",
+      "firstIndexedAt": "2026-11-25T22:16:04.557Z",
+      "url": "https://www.dreamworkhq.com/job/5f2366e5-46fb-4769-b182-634b209c4ce0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "328a63df-e9af-4f19-8bed-9ff0bacd4168",
@@ -4773,21 +4968,6 @@
       "postedAt": "2026-10-02T20:30:20.163Z",
       "firstIndexedAt": "2026-11-25T22:02:14.401Z",
       "url": "https://www.dreamworkhq.com/job/565687bc-8f11-4444-ab11-750d3d64282a?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "2b4179ce-d8ad-4e62-90e5-f1ee45a7ed3d",
-      "title": "Frontend Developer (Vue.js)",
-      "company": "AMZ-Consult",
-      "companyDomain": null,
-      "location": "Ukraine",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:41:29.345Z",
-      "firstIndexedAt": "2026-11-25T21:52:15.644Z",
-      "url": "https://www.dreamworkhq.com/job/2b4179ce-d8ad-4e62-90e5-f1ee45a7ed3d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "b723e006-da4b-4321-bc94-3b6f85003472",
@@ -5000,21 +5180,6 @@
       "url": "https://www.dreamworkhq.com/job/a6156e88-d2ab-4625-9d2a-f5157e6ce799?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "7019083d-623c-47ea-9e95-12f8b70aff7a",
-      "title": "Lead Mobile Engineer - React Native",
-      "company": "DiliTrust",
-      "companyDomain": "dilitrust.com",
-      "location": "Paris - La Défense",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-03-23T16:41:02.831Z",
-      "firstIndexedAt": "2026-11-25T21:15:41.781Z",
-      "url": "https://www.dreamworkhq.com/job/7019083d-623c-47ea-9e95-12f8b70aff7a?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "906feace-3465-4373-8967-f12bf130967f",
       "title": "Member of Technical Staff – API, Frontend, Interface, Integrations",
       "company": "Lyceum",
@@ -5040,7 +5205,7 @@
       "salaryMax": 190300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T18:05:08.037Z",
+      "postedAt": "2026-11-25T18:19:13.301Z",
       "firstIndexedAt": "2026-11-25T20:53:08.483Z",
       "url": "https://www.dreamworkhq.com/job/26472473-f9ae-4b32-9ce0-1e0bb2a3bd82?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -5115,7 +5280,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T13:35:45.588Z",
+      "postedAt": "2026-11-25T01:46:58.739Z",
       "firstIndexedAt": "2026-11-25T19:25:57.876Z",
       "url": "https://www.dreamworkhq.com/job/5a0972f3-34a3-481b-b05f-5bb173e4b388?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -5135,19 +5300,19 @@
       "url": "https://www.dreamworkhq.com/job/be4ab607-bb04-4c90-841a-2f4bb2d7b290?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "60baf66d-dc6f-4d9d-99cd-49427f6a9f66",
-      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Mexico/Remote",
+      "id": "0a5f59a6-d8f4-4eb9-931d-d8c9a9c9e59b",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Colombia/Remote",
       "company": "Truelogic",
       "companyDomain": "truelogic.io",
-      "location": "Mexico City",
+      "location": "Bogota",
       "remoteType": "remote",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T20:08:43.241Z",
+      "postedAt": "2026-11-24T20:08:26.368Z",
       "firstIndexedAt": "2026-11-25T18:30:42.559Z",
-      "url": "https://www.dreamworkhq.com/job/60baf66d-dc6f-4d9d-99cd-49427f6a9f66?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "url": "https://www.dreamworkhq.com/job/0a5f59a6-d8f4-4eb9-931d-d8c9a9c9e59b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "20f27496-b6c3-4341-9422-4c2c70b8b1b4",
@@ -5163,6 +5328,21 @@
       "postedAt": "2026-11-24T20:08:18.635Z",
       "firstIndexedAt": "2026-11-25T18:30:42.559Z",
       "url": "https://www.dreamworkhq.com/job/20f27496-b6c3-4341-9422-4c2c70b8b1b4?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "60baf66d-dc6f-4d9d-99cd-49427f6a9f66",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Mexico/Remote",
+      "company": "Truelogic",
+      "companyDomain": "truelogic.io",
+      "location": "Mexico City",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-24T20:08:43.241Z",
+      "firstIndexedAt": "2026-11-25T18:30:42.559Z",
+      "url": "https://www.dreamworkhq.com/job/60baf66d-dc6f-4d9d-99cd-49427f6a9f66?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "6ccf6898-36b3-483b-b52d-421120761942",
@@ -5370,7 +5550,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:30:51.001Z",
+      "postedAt": "2026-11-25T22:45:46.871Z",
       "firstIndexedAt": "2026-11-25T14:33:09.630Z",
       "url": "https://www.dreamworkhq.com/job/a046514e-1da8-4d30-8b70-9c5bf81ec938?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -5390,19 +5570,19 @@
       "url": "https://www.dreamworkhq.com/job/4021b587-bd73-44bd-abee-4e35cf02de14?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "fc65d1eb-33ae-4f5e-be07-0a8037b246aa",
-      "title": "Frontend Engineer",
-      "company": "ICSGBLCOR",
-      "companyDomain": "ing.com",
-      "location": "Manila (One Ayala Tower 2)",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
+      "id": "ef728d92-3eeb-4b20-a7d9-25974395ffdd",
+      "title": "Développeur(euse) logiciel sénior - C++/JavaScript",
+      "company": "Spiria",
+      "companyDomain": "spiria.com",
+      "location": "Montreal",
+      "remoteType": null,
+      "salaryMin": 67000,
+      "salaryMax": 84000,
+      "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T16:48:24.480Z",
-      "firstIndexedAt": "2026-11-25T14:17:27.801Z",
-      "url": "https://www.dreamworkhq.com/job/fc65d1eb-33ae-4f5e-be07-0a8037b246aa?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "postedAt": "2026-11-23T20:35:05.522Z",
+      "firstIndexedAt": "2026-11-25T14:15:54.860Z",
+      "url": "https://www.dreamworkhq.com/job/ef728d92-3eeb-4b20-a7d9-25974395ffdd?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "7a457781-6c39-44f9-8238-f4f608fd720d",
@@ -5420,21 +5600,6 @@
       "url": "https://www.dreamworkhq.com/job/7a457781-6c39-44f9-8238-f4f608fd720d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "ef728d92-3eeb-4b20-a7d9-25974395ffdd",
-      "title": "Développeur(euse) logiciel sénior - C++/JavaScript",
-      "company": "Spiria",
-      "companyDomain": "spiria.com",
-      "location": "Montreal",
-      "remoteType": null,
-      "salaryMin": 67000,
-      "salaryMax": 84000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T20:35:05.522Z",
-      "firstIndexedAt": "2026-11-25T14:15:54.860Z",
-      "url": "https://www.dreamworkhq.com/job/ef728d92-3eeb-4b20-a7d9-25974395ffdd?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "b7796dae-3606-40cc-92f5-d3f1e16dd38e",
       "title": "ETIC, Full Stack Developer (Python+React) - Senior Associate",
       "company": "Pwc",
@@ -5445,7 +5610,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T14:23:39.650Z",
+      "postedAt": "2026-11-24T14:36:31.906Z",
       "firstIndexedAt": "2026-11-25T14:15:42.918Z",
       "url": "https://www.dreamworkhq.com/job/b7796dae-3606-40cc-92f5-d3f1e16dd38e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -5490,7 +5655,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T00:49:30.700Z",
+      "postedAt": "2026-11-25T01:01:45.117Z",
       "firstIndexedAt": "2026-11-25T13:58:03.687Z",
       "url": "https://www.dreamworkhq.com/job/0e9bb0e6-5bd3-4d97-948e-e866c55958eb?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -5505,7 +5670,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T17:16:10.407Z",
+      "postedAt": "2026-11-26T05:30:56.393Z",
       "firstIndexedAt": "2026-11-25T13:55:31.802Z",
       "url": "https://www.dreamworkhq.com/job/4587d076-5ab9-45ed-bb54-e81b44f8ad1e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -5525,19 +5690,19 @@
       "url": "https://www.dreamworkhq.com/job/df084b38-ca4a-4db0-a6c9-41b9f348dcb0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "e61bf107-dea2-43fb-a99b-c487eb1e5c56",
-      "title": "Frontend Engineer",
-      "company": "Akamai Technologies",
-      "companyDomain": "akamai.com",
-      "location": "Israel",
+      "id": "c49606e3-9a26-48e0-a854-db8919dc9e7d",
+      "title": "Frontend Software Engineer",
+      "company": "Newsweek",
+      "companyDomain": "newsweek.com",
+      "location": "Remote, United Kingdom",
       "remoteType": "remote",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T10:42:36.000Z",
-      "firstIndexedAt": "2026-11-25T12:46:03.558Z",
-      "url": "https://www.dreamworkhq.com/job/e61bf107-dea2-43fb-a99b-c487eb1e5c56?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "postedAt": "2026-11-24T18:03:23.000Z",
+      "firstIndexedAt": "2026-11-25T12:45:31.993Z",
+      "url": "https://www.dreamworkhq.com/job/c49606e3-9a26-48e0-a854-db8919dc9e7d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "56d8950b-5500-446d-9ecc-c82583d9b085",
@@ -5553,21 +5718,6 @@
       "postedAt": "2026-11-24T18:03:20.000Z",
       "firstIndexedAt": "2026-11-25T12:45:31.993Z",
       "url": "https://www.dreamworkhq.com/job/56d8950b-5500-446d-9ecc-c82583d9b085?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "c49606e3-9a26-48e0-a854-db8919dc9e7d",
-      "title": "Frontend Software Engineer",
-      "company": "Newsweek",
-      "companyDomain": "newsweek.com",
-      "location": "Remote, United Kingdom",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T18:03:23.000Z",
-      "firstIndexedAt": "2026-11-25T12:45:31.993Z",
-      "url": "https://www.dreamworkhq.com/job/c49606e3-9a26-48e0-a854-db8919dc9e7d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "94305de4-222f-46bf-9108-b41915b41409",
@@ -5600,21 +5750,6 @@
       "url": "https://www.dreamworkhq.com/job/c6761965-10d8-4857-8042-c8fd6e8f76cf?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "bdc510c4-aac8-4587-bda7-aa00690c3b85",
-      "title": "Software Engineer (Fullstack- Java (must have) + React)",
-      "company": "NielsenIQ",
-      "companyDomain": "nielseniq.com",
-      "location": "Chennai, TN, India",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T10:01:02.545Z",
-      "firstIndexedAt": "2026-11-25T11:02:09.458Z",
-      "url": "https://www.dreamworkhq.com/job/bdc510c4-aac8-4587-bda7-aa00690c3b85?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "db4992c0-ecf5-4fe2-8b64-48232a3692be",
       "title": "Feature Lead - Technology-JavaScript / Node Developer",
       "company": "Lateral US",
@@ -5640,7 +5775,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T03:35:31.516Z",
+      "postedAt": "2026-11-25T03:46:15.660Z",
       "firstIndexedAt": "2026-11-25T10:35:40.374Z",
       "url": "https://www.dreamworkhq.com/job/84c9ed88-ed72-4f09-b6ec-6cac78d64eb2?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -5745,7 +5880,7 @@
       "salaryMax": 120000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T12:22:30.501Z",
+      "postedAt": "2026-11-23T14:48:26.433Z",
       "firstIndexedAt": "2026-11-25T07:22:06.998Z",
       "url": "https://www.dreamworkhq.com/job/1d236f0b-0158-4a13-b7d7-16ffaa3c21f7?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -6380,21 +6515,6 @@
       "url": "https://www.dreamworkhq.com/job/956a0af5-648f-463e-926b-2259b301949c?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "5dcf61f5-9bc5-4c45-8c3d-be5899200f35",
-      "title": "Front End Developer",
-      "company": "Playtech",
-      "companyDomain": "playtech.com",
-      "location": "Kyiv, , Ukraine",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T16:53:51.701Z",
-      "firstIndexedAt": "2026-11-24T23:00:40.657Z",
-      "url": "https://www.dreamworkhq.com/job/5dcf61f5-9bc5-4c45-8c3d-be5899200f35?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "bee60038-51f3-4826-a497-ffe7424f1e0e",
       "title": "Junior Front End Developer",
       "company": "Playtech",
@@ -6408,6 +6528,21 @@
       "postedAt": "2026-11-23T16:52:33.384Z",
       "firstIndexedAt": "2026-11-24T23:00:40.657Z",
       "url": "https://www.dreamworkhq.com/job/bee60038-51f3-4826-a497-ffe7424f1e0e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "5dcf61f5-9bc5-4c45-8c3d-be5899200f35",
+      "title": "Front End Developer",
+      "company": "Playtech",
+      "companyDomain": "playtech.com",
+      "location": "Kyiv, , Ukraine",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-23T16:53:51.701Z",
+      "firstIndexedAt": "2026-11-24T23:00:40.657Z",
+      "url": "https://www.dreamworkhq.com/job/5dcf61f5-9bc5-4c45-8c3d-be5899200f35?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "af6355d7-b0b7-4969-b79f-f263be18a2bc",
@@ -6545,21 +6680,6 @@
       "url": "https://www.dreamworkhq.com/job/72670899-605f-4ce7-9af1-1f61c7a1ead1?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "a760d0ba-7793-4878-aaf9-e6628746ec2c",
-      "title": "Front-End Engineer II - Data Marketplace Experiences",
-      "company": "The Trade Desk",
-      "companyDomain": "thetradedesk.com",
-      "location": "New York",
-      "remoteType": null,
-      "salaryMin": 103200,
-      "salaryMax": 189200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T16:47:40.000Z",
-      "firstIndexedAt": "2026-11-24T20:00:29.074Z",
-      "url": "https://www.dreamworkhq.com/job/a760d0ba-7793-4878-aaf9-e6628746ec2c?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "3319fb19-3158-477e-a619-9e604ba6e242",
       "title": "Front-End Engineer II - Reporting",
       "company": "The Trade Desk",
@@ -6573,6 +6693,21 @@
       "postedAt": "2026-11-23T18:34:16.000Z",
       "firstIndexedAt": "2026-11-24T20:00:29.074Z",
       "url": "https://www.dreamworkhq.com/job/3319fb19-3158-477e-a619-9e604ba6e242?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "a760d0ba-7793-4878-aaf9-e6628746ec2c",
+      "title": "Front-End Engineer II - Data Marketplace Experiences",
+      "company": "The Trade Desk",
+      "companyDomain": "thetradedesk.com",
+      "location": "New York",
+      "remoteType": null,
+      "salaryMin": 103200,
+      "salaryMax": 189200,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-24T16:47:40.000Z",
+      "firstIndexedAt": "2026-11-24T20:00:29.074Z",
+      "url": "https://www.dreamworkhq.com/job/a760d0ba-7793-4878-aaf9-e6628746ec2c?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "dd197361-7ab3-49d1-99e1-07eb204b95a6",
@@ -6618,21 +6753,6 @@
       "postedAt": "2026-11-24T10:44:42.679Z",
       "firstIndexedAt": "2026-11-24T18:16:06.273Z",
       "url": "https://www.dreamworkhq.com/job/14a7ee60-6594-4d61-a964-c686779d0b35?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "cd7d1f60-c8f5-40f1-af46-19d6e6775da8",
-      "title": "Desarrollador/a java javascript pslq",
-      "company": "CAS TRAINING",
-      "companyDomain": "castraining.com",
-      "location": "100% En remoto",
-      "remoteType": "remote",
-      "salaryMin": 30000,
-      "salaryMax": 34000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T14:02:23.000Z",
-      "firstIndexedAt": "2026-11-24T18:03:37.197Z",
-      "url": "https://www.dreamworkhq.com/job/cd7d1f60-c8f5-40f1-af46-19d6e6775da8?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "9da91605-b133-4b19-8368-57865d2f1443",
@@ -6705,7 +6825,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T19:02:33.556Z",
+      "postedAt": "2026-11-26T19:32:53.816Z",
       "firstIndexedAt": "2026-11-24T14:06:04.028Z",
       "url": "https://www.dreamworkhq.com/job/f9dc3ead-1c56-4bb0-9d9f-557d9f30df5e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -6740,21 +6860,6 @@
       "url": "https://www.dreamworkhq.com/job/3b233cb9-8b1d-4e55-9433-ffc34c8baf06?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "68bc13fd-f9cf-461c-bc9b-bd115528ec17",
-      "title": "Senior React Native Engineer (FinTech)",
-      "company": "NerdySoft",
-      "companyDomain": "nerdysoft.com",
-      "location": "Europe",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T12:33:12.389Z",
-      "firstIndexedAt": "2026-11-24T13:35:59.662Z",
-      "url": "https://www.dreamworkhq.com/job/68bc13fd-f9cf-461c-bc9b-bd115528ec17?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "30b5bf1e-4d75-4e95-8fcf-7967ba08b64b",
       "title": "Middle React Native Engineer (FinTech)",
       "company": "NerdySoft",
@@ -6770,19 +6875,19 @@
       "url": "https://www.dreamworkhq.com/job/30b5bf1e-4d75-4e95-8fcf-7967ba08b64b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "d8f6ebb1-feca-4bd9-9f6b-0890fecfa1a7",
-      "title": "Software Engineer - Java/React Fullstack",
-      "company": "Objective",
-      "companyDomain": "objective.com",
-      "location": "Sydney NSW",
-      "remoteType": "hybrid",
+      "id": "68bc13fd-f9cf-461c-bc9b-bd115528ec17",
+      "title": "Senior React Native Engineer (FinTech)",
+      "company": "NerdySoft",
+      "companyDomain": "nerdysoft.com",
+      "location": "Europe",
+      "remoteType": "remote",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T23:56:05.000Z",
-      "firstIndexedAt": "2026-11-24T13:17:22.581Z",
-      "url": "https://www.dreamworkhq.com/job/d8f6ebb1-feca-4bd9-9f6b-0890fecfa1a7?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+      "postedAt": "2026-11-24T12:33:12.389Z",
+      "firstIndexedAt": "2026-11-24T13:35:59.662Z",
+      "url": "https://www.dreamworkhq.com/job/68bc13fd-f9cf-461c-bc9b-bd115528ec17?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "53e78be1-2c06-4fc1-b7a1-5dd3cd04116b",
@@ -6840,24 +6945,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T04:48:34.527Z",
+      "postedAt": "2026-11-24T11:45:54.949Z",
       "firstIndexedAt": "2026-11-24T13:03:07.852Z",
       "url": "https://www.dreamworkhq.com/job/971ed42c-8126-404a-8e0a-a7cd9a3c92d0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "de70fb10-3778-4874-aaf8-4345de96f6b3",
-      "title": "Desarrollador/a Frontend – React Native",
-      "company": "knowmad mood",
-      "companyDomain": "knowmad.com",
-      "location": "Madrid, España, Spain",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T11:59:10.000Z",
-      "firstIndexedAt": "2026-11-24T12:45:20.166Z",
-      "url": "https://www.dreamworkhq.com/job/de70fb10-3778-4874-aaf8-4345de96f6b3?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "b7608ee1-383a-4552-8510-95e4156862e1",
@@ -6873,21 +6963,6 @@
       "postedAt": "2026-11-24T08:20:20.000Z",
       "firstIndexedAt": "2026-11-24T12:34:47.156Z",
       "url": "https://www.dreamworkhq.com/job/b7608ee1-383a-4552-8510-95e4156862e1?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "54b3af42-4469-4ce5-8036-971a6605be68",
-      "title": "Senior Software Engineer - React",
-      "company": "Cigna",
-      "companyDomain": "cigna.com",
-      "location": "Bengaluru, India",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T01:16:03.890Z",
-      "firstIndexedAt": "2026-11-24T12:16:28.559Z",
-      "url": "https://www.dreamworkhq.com/job/54b3af42-4469-4ce5-8036-971a6605be68?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "3b8f14d5-3561-468d-b882-12496f4a63a6",
@@ -7010,21 +7085,6 @@
       "url": "https://www.dreamworkhq.com/job/446e6764-ed1c-4794-9e11-e725c6ac7c5a?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "d91fde1c-bf08-4a05-bdcc-5807b62ad849",
-      "title": "Desenvolvedor Full Stack Java/React - Sênior",
-      "company": "Join us to be part of our team! 🧡",
-      "companyDomain": "fcamara.com.br",
-      "location": "Brazil",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T12:06:22.498Z",
-      "firstIndexedAt": "2026-11-24T03:01:04.857Z",
-      "url": "https://www.dreamworkhq.com/job/d91fde1c-bf08-4a05-bdcc-5807b62ad849?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "22f54b88-8b44-4239-8abd-4dbb9a5a250d",
       "title": "Full-Stack Engineer (Node.js + React/Next.js)",
       "company": "Jobgether",
@@ -7055,36 +7115,6 @@
       "url": "https://www.dreamworkhq.com/job/7dceedf8-e00c-41bc-82fc-a8acb724fd06?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "797c7d3a-86dc-4219-bd23-98c814fc3c96",
-      "title": "Software Engineer - Python/Typescript",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Toronto, Ontario, Canada",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T20:43:11.000Z",
-      "firstIndexedAt": "2026-11-24T02:36:05.403Z",
-      "url": "https://www.dreamworkhq.com/job/797c7d3a-86dc-4219-bd23-98c814fc3c96?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "de1add64-8d1f-4f21-8a2e-1fbc5459e0dc",
-      "title": "Software Engineer - Python/Typescript",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Seattle, Washington, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T19:59:29.000Z",
-      "firstIndexedAt": "2026-11-24T02:35:59.433Z",
-      "url": "https://www.dreamworkhq.com/job/de1add64-8d1f-4f21-8a2e-1fbc5459e0dc?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "e94ad504-5817-43a3-aac6-ddfc9125d86b",
       "title": "Senior Frontend Engineer (Angular)",
       "company": "Corto Pty Ltd",
@@ -7098,81 +7128,6 @@
       "postedAt": "2026-11-23T21:20:51.000Z",
       "firstIndexedAt": "2026-11-24T02:35:27.559Z",
       "url": "https://www.dreamworkhq.com/job/e94ad504-5817-43a3-aac6-ddfc9125d86b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "47cd7c19-951d-4c1e-9af1-3e526b46ad4f",
-      "title": "Python/Typescript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Seattle, Washington, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T17:58:49.000Z",
-      "firstIndexedAt": "2026-11-24T02:35:08.329Z",
-      "url": "https://www.dreamworkhq.com/job/47cd7c19-951d-4c1e-9af1-3e526b46ad4f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "83a86938-7d83-49cf-bc50-1dcff148cc5e",
-      "title": "Software Engineer - Python/Typescript",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "New York, New York, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T20:14:22.000Z",
-      "firstIndexedAt": "2026-11-24T02:35:08.329Z",
-      "url": "https://www.dreamworkhq.com/job/83a86938-7d83-49cf-bc50-1dcff148cc5e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "57cf4c84-495d-4af0-b183-1d7ff348c077",
-      "title": "Python/Typescript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Chicago, Illinois, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T18:08:45.000Z",
-      "firstIndexedAt": "2026-11-24T02:35:00.426Z",
-      "url": "https://www.dreamworkhq.com/job/57cf4c84-495d-4af0-b183-1d7ff348c077?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "60da7a2e-1b9e-45fb-bc09-872e0a52e752",
-      "title": "Software Engineer - Python/Typescript",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "San Francisco, California, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T20:02:27.000Z",
-      "firstIndexedAt": "2026-11-24T02:33:44.320Z",
-      "url": "https://www.dreamworkhq.com/job/60da7a2e-1b9e-45fb-bc09-872e0a52e752?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "69ae39f8-ef0d-4f5d-b823-7f23b40368b2",
-      "title": "Python/Typescript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "San Francisco, California, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T20:38:44.000Z",
-      "firstIndexedAt": "2026-11-24T02:33:35.564Z",
-      "url": "https://www.dreamworkhq.com/job/69ae39f8-ef0d-4f5d-b823-7f23b40368b2?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "d7dc80bf-7f4a-4ec4-b32f-dfcccd2d1bc3",
@@ -7205,36 +7160,6 @@
       "url": "https://www.dreamworkhq.com/job/13e3547c-d8f3-4670-9a83-83ee33e9e722?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "f73bfe29-0264-40ab-b11e-51cae6893090",
-      "title": "Python/Typescript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Austin, Texas, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T22:56:48.000Z",
-      "firstIndexedAt": "2026-11-24T02:33:01.592Z",
-      "url": "https://www.dreamworkhq.com/job/f73bfe29-0264-40ab-b11e-51cae6893090?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "112a0966-8fe4-4081-8f87-d389124cf075",
-      "title": "Python/Typescript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Montreal, Quebec, Canada",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T21:22:41.000Z",
-      "firstIndexedAt": "2026-11-24T02:32:06.358Z",
-      "url": "https://www.dreamworkhq.com/job/112a0966-8fe4-4081-8f87-d389124cf075?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "77eb80c2-ac78-4008-916d-e708cc317f72",
       "title": "Lead Quality Automation Engineer - Playwright with Typescript",
       "company": "Wolters Kluwer",
@@ -7248,66 +7173,6 @@
       "postedAt": "2026-11-23T12:16:51.000Z",
       "firstIndexedAt": "2026-11-24T02:31:46.997Z",
       "url": "https://www.dreamworkhq.com/job/77eb80c2-ac78-4008-916d-e708cc317f72?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "0677397b-7c13-4fe2-ba74-d59bc6ce65e6",
-      "title": "JavaScript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Bengaluru, Karnataka, 560001 India",
-      "remoteType": "remote",
-      "salaryMin": 104000,
-      "salaryMax": 208000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T19:57:45.000Z",
-      "firstIndexedAt": "2026-11-24T02:31:46.997Z",
-      "url": "https://www.dreamworkhq.com/job/0677397b-7c13-4fe2-ba74-d59bc6ce65e6?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "b8d5497c-2eda-4c05-af8f-72aa69cad1c5",
-      "title": "Python/Typescript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "New York, New York, United States",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T21:36:14.000Z",
-      "firstIndexedAt": "2026-11-24T02:31:03.352Z",
-      "url": "https://www.dreamworkhq.com/job/b8d5497c-2eda-4c05-af8f-72aa69cad1c5?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "f26e3ccf-09cf-4233-953d-650b0b43f532",
-      "title": "Software Engineer - Python/Typescript",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Montreal, Quebec, Canada",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T21:08:59.000Z",
-      "firstIndexedAt": "2026-11-24T02:30:38.874Z",
-      "url": "https://www.dreamworkhq.com/job/f26e3ccf-09cf-4233-953d-650b0b43f532?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "6f0b1a36-cd0a-4048-a268-74da8d13cc4b",
-      "title": "Python/Typescript Engineer",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "Toronto, Ontario, Canada",
-      "remoteType": "remote",
-      "salaryMin": 353600,
-      "salaryMax": 416000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-23T19:36:45.000Z",
-      "firstIndexedAt": "2026-11-24T02:30:38.874Z",
-      "url": "https://www.dreamworkhq.com/job/6f0b1a36-cd0a-4048-a268-74da8d13cc4b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "ec99df9b-c439-4c20-9ad9-2d29180b4140",
@@ -7335,7 +7200,7 @@
       "salaryMax": 155700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T15:47:49.462Z",
+      "postedAt": "2026-11-23T16:03:50.580Z",
       "firstIndexedAt": "2026-11-24T01:53:49.275Z",
       "url": "https://www.dreamworkhq.com/job/26bf42b1-4845-4a37-9220-7a0051b74701?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -7460,21 +7325,6 @@
       "url": "https://www.dreamworkhq.com/job/bb86b03f-6604-4975-af3f-da8af66ce37c?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "ffbb167c-2b72-40e2-9223-cbd062d25a2f",
-      "title": "Sr Full Stack (Node+React) Developer with the product experience and mindset",
-      "company": "Talentuch",
-      "companyDomain": "talentuch.com",
-      "location": "Europe",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-09T11:09:47.253Z",
-      "firstIndexedAt": "2026-11-23T15:21:34.935Z",
-      "url": "https://www.dreamworkhq.com/job/ffbb167c-2b72-40e2-9223-cbd062d25a2f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "9181bb1c-f92a-4111-9cd9-3b75be072142",
       "title": "Trainee AQA Engineer with JavaScript",
       "company": "GlobalLogic",
@@ -7530,7 +7380,7 @@
       "salaryMax": 149000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-25T03:18:25.557Z",
+      "postedAt": "2026-11-25T03:31:42.548Z",
       "firstIndexedAt": "2026-11-23T15:08:16.586Z",
       "url": "https://www.dreamworkhq.com/job/47d2abb6-1807-412f-9117-97d5373670fc?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -7545,7 +7395,7 @@
       "salaryMax": 144200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T10:50:24.877Z",
+      "postedAt": "2026-11-21T23:05:30.210Z",
       "firstIndexedAt": "2026-11-23T14:52:35.712Z",
       "url": "https://www.dreamworkhq.com/job/8b8b1ce2-77d2-4be8-9dec-dcbd7efa7148?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -7575,39 +7425,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T07:21:47.420Z",
+      "postedAt": "2026-11-23T11:33:18.714Z",
       "firstIndexedAt": "2026-11-23T12:40:42.849Z",
       "url": "https://www.dreamworkhq.com/job/2a8ad234-1eee-4a58-a3d9-629f948f4648?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "22ee550a-0990-41d2-be0f-1ff556833c20",
-      "title": "Python/React Senior Engineer",
-      "company": "Deutsche Bank",
-      "companyDomain": "db.com",
-      "location": "London 10 Upper Bank Street",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T05:18:20.209Z",
-      "firstIndexedAt": "2026-11-23T12:18:34.236Z",
-      "url": "https://www.dreamworkhq.com/job/22ee550a-0990-41d2-be0f-1ff556833c20?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "9d15b141-912d-4365-a0fc-9492fa92b442",
-      "title": "Software Engineer III - Java, React, Cloud",
-      "company": "JPMorgan Chase",
-      "companyDomain": "careers.jpmorgan.com",
-      "location": "Hyderabad, Telangana, India",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T10:46:56.000Z",
-      "firstIndexedAt": "2026-11-23T10:48:55.780Z",
-      "url": "https://www.dreamworkhq.com/job/9d15b141-912d-4365-a0fc-9492fa92b442?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "e1a34c7d-ea9e-4b51-a64e-50fe70c48ef1",
@@ -7623,6 +7443,21 @@
       "postedAt": "2026-11-23T10:27:26.000Z",
       "firstIndexedAt": "2026-11-23T10:48:55.780Z",
       "url": "https://www.dreamworkhq.com/job/e1a34c7d-ea9e-4b51-a64e-50fe70c48ef1?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "9d15b141-912d-4365-a0fc-9492fa92b442",
+      "title": "Software Engineer III - Java, React, Cloud",
+      "company": "JPMorgan Chase",
+      "companyDomain": "careers.jpmorgan.com",
+      "location": "Hyderabad, Telangana, India",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-27T10:46:56.000Z",
+      "firstIndexedAt": "2026-11-23T10:48:55.780Z",
+      "url": "https://www.dreamworkhq.com/job/9d15b141-912d-4365-a0fc-9492fa92b442?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "0182964c-6f03-4b02-b34d-7728b2848d6c",
@@ -7670,21 +7505,6 @@
       "url": "https://www.dreamworkhq.com/job/427c2ede-f345-4e87-95a1-748d63f71938?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "12fccf75-c2bb-4cf6-b3c3-8b4da243050e",
-      "title": "Senior React Developer",
-      "company": "Persistent Systems",
-      "companyDomain": "persistent.com",
-      "location": "PUNE",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-22T15:48:18.000Z",
-      "firstIndexedAt": "2026-11-23T02:30:38.092Z",
-      "url": "https://www.dreamworkhq.com/job/12fccf75-c2bb-4cf6-b3c3-8b4da243050e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "0b3a0142-1cad-40ac-8731-b5043301915a",
       "title": "Junior/Middle TypeScript-розробник",
       "company": "Dualista",
@@ -7715,21 +7535,6 @@
       "url": "https://www.dreamworkhq.com/job/adbffa65-dce9-4d63-bae1-56cab3dfb579?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "9f341f04-e9ce-4e59-b154-9dee85b92cf0",
-      "title": "Middle Full-Stack Engineer (React, Java)",
-      "company": "Miratech",
-      "companyDomain": "miratechgroup.com",
-      "location": "New York, NY, United States",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-22T12:30:16.663Z",
-      "firstIndexedAt": "2026-11-22T16:15:40.844Z",
-      "url": "https://www.dreamworkhq.com/job/9f341f04-e9ce-4e59-b154-9dee85b92cf0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "40f7321b-696c-4c7a-8feb-a68ab05d0a69",
       "title": "Middle Full-Stack Engineer (React, Java)",
       "company": "Miratech",
@@ -7743,6 +7548,21 @@
       "postedAt": "2026-11-22T12:29:57.622Z",
       "firstIndexedAt": "2026-11-22T16:15:40.844Z",
       "url": "https://www.dreamworkhq.com/job/40f7321b-696c-4c7a-8feb-a68ab05d0a69?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "9f341f04-e9ce-4e59-b154-9dee85b92cf0",
+      "title": "Middle Full-Stack Engineer (React, Java)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "New York, NY, United States",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-22T12:30:16.663Z",
+      "firstIndexedAt": "2026-11-22T16:15:40.844Z",
+      "url": "https://www.dreamworkhq.com/job/9f341f04-e9ce-4e59-b154-9dee85b92cf0?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "d7310a68-0aa1-4ae1-a48e-273441fa5dd6",
@@ -7775,36 +7595,6 @@
       "url": "https://www.dreamworkhq.com/job/42801718-f691-49a1-aa21-55700c325174?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "2c48672e-0f7e-41ad-84eb-abdcc5dc4347",
-      "title": "Senior Full Stack Engineer (Frontend-Leaning)",
-      "company": "Titanlink Recruiting",
-      "companyDomain": null,
-      "location": "New York, New York, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T19:28:06.000Z",
-      "firstIndexedAt": "2026-11-22T03:07:22.355Z",
-      "url": "https://www.dreamworkhq.com/job/2c48672e-0f7e-41ad-84eb-abdcc5dc4347?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "12be4235-2f43-4877-bdb2-67f38adfe1ea",
-      "title": "Front End Developer",
-      "company": "AU Small Finance Bank",
-      "companyDomain": "aubank.in",
-      "location": "Mumbai Corporate Office BKC, Mumbai, Maharashtra, India",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T22:46:01.000Z",
-      "firstIndexedAt": "2026-11-22T03:00:53.008Z",
-      "url": "https://www.dreamworkhq.com/job/12be4235-2f43-4877-bdb2-67f38adfe1ea?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "f1b72916-82b1-4cf5-a2c4-5a20d6e021b8",
       "title": "Intern- Software Engineer, Front-End",
       "company": "Symbotic",
@@ -7818,21 +7608,6 @@
       "postedAt": "2026-11-21T16:16:35.000Z",
       "firstIndexedAt": "2026-11-22T03:00:10.364Z",
       "url": "https://www.dreamworkhq.com/job/f1b72916-82b1-4cf5-a2c4-5a20d6e021b8?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "49cc1165-2a92-4b0e-8ecc-33154ebb7f8f",
-      "title": "Senior Full Stack Engineer (TypeScript / Node.js)",
-      "company": "Storyteq",
-      "companyDomain": "storyteq.com",
-      "location": "Amsterdam, North Holland, Netherlands",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T19:24:54.000Z",
-      "firstIndexedAt": "2026-11-22T02:51:03.302Z",
-      "url": "https://www.dreamworkhq.com/job/49cc1165-2a92-4b0e-8ecc-33154ebb7f8f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "4abaa9f9-63ed-4a15-99f7-6ca791221f63",
@@ -7850,36 +7625,6 @@
       "url": "https://www.dreamworkhq.com/job/4abaa9f9-63ed-4a15-99f7-6ca791221f63?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "66e0435f-2599-4b16-bd4d-c3a93d39aebb",
-      "title": "Senior / Lead Full-Stack Developer (React PWA / Node.js / .NET)",
-      "company": "Atlas Systems",
-      "companyDomain": "atlassystems.com",
-      "location": "Bengaluru, Karnataka, 560078, India",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T18:59:28.000Z",
-      "firstIndexedAt": "2026-11-22T02:35:40.981Z",
-      "url": "https://www.dreamworkhq.com/job/66e0435f-2599-4b16-bd4d-c3a93d39aebb?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "bc4f7929-00d5-4c4f-a71b-b63133e94e75",
-      "title": "Software Engineer 1 - (Full-Stack, Python, React)",
-      "company": "Akina",
-      "companyDomain": "akina.com",
-      "location": "Fort Meade, Maryland",
-      "remoteType": "onsite",
-      "salaryMin": 169000,
-      "salaryMax": 207000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T19:11:23.000Z",
-      "firstIndexedAt": "2026-11-22T02:35:32.020Z",
-      "url": "https://www.dreamworkhq.com/job/bc4f7929-00d5-4c4f-a71b-b63133e94e75?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "e7cdde3a-0eec-4d91-81de-0988533cae50",
       "title": "Senior/Staff Software Engineer – Frontend",
       "company": "Generalintuition",
@@ -7893,36 +7638,6 @@
       "postedAt": "2026-09-29T12:02:31.334Z",
       "firstIndexedAt": "2026-11-22T00:35:13.737Z",
       "url": "https://www.dreamworkhq.com/job/e7cdde3a-0eec-4d91-81de-0988533cae50?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "677a36f0-2ad6-42a1-adb8-54b44bbfd435",
-      "title": "Engineer I/II – Reactor Development",
-      "company": "General Flash",
-      "companyDomain": "generalflash.com",
-      "location": "Cambridge, MA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-13T20:03:36.781Z",
-      "firstIndexedAt": "2026-11-22T00:35:09.210Z",
-      "url": "https://www.dreamworkhq.com/job/677a36f0-2ad6-42a1-adb8-54b44bbfd435?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "ffc717a7-185c-4ab6-a855-a28066385c08",
-      "title": "Senior Reactor Engineer",
-      "company": "General Flash",
-      "companyDomain": "generalflash.com",
-      "location": "Cambridge, MA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-13T20:47:14.907Z",
-      "firstIndexedAt": "2026-11-22T00:35:09.210Z",
-      "url": "https://www.dreamworkhq.com/job/ffc717a7-185c-4ab6-a855-a28066385c08?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "8cd5769a-e61b-45b9-b061-b6736c629a3a",
@@ -7940,21 +7655,6 @@
       "url": "https://www.dreamworkhq.com/job/8cd5769a-e61b-45b9-b061-b6736c629a3a?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "97769005-3be0-4211-ad08-af3e1324719d",
-      "title": "Member of Technical Staff (Frontend)",
-      "company": "Footprint",
-      "companyDomain": "footprint.co.nz",
-      "location": "San Francisco",
-      "remoteType": null,
-      "salaryMin": 180000,
-      "salaryMax": 260000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-11T20:41:02.905Z",
-      "firstIndexedAt": "2026-11-22T00:34:32.798Z",
-      "url": "https://www.dreamworkhq.com/job/97769005-3be0-4211-ad08-af3e1324719d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "10b2d331-6114-49a2-a4f0-4b61fc813eb2",
       "title": "Member of Technical Staff (Frontend)",
       "company": "Footprint",
@@ -7968,6 +7668,21 @@
       "postedAt": "2026-06-16T21:49:02.250Z",
       "firstIndexedAt": "2026-11-22T00:34:32.798Z",
       "url": "https://www.dreamworkhq.com/job/10b2d331-6114-49a2-a4f0-4b61fc813eb2?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "97769005-3be0-4211-ad08-af3e1324719d",
+      "title": "Member of Technical Staff (Frontend)",
+      "company": "Footprint",
+      "companyDomain": "footprint.co.nz",
+      "location": "San Francisco",
+      "remoteType": null,
+      "salaryMin": 180000,
+      "salaryMax": 260000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-11T20:41:02.905Z",
+      "firstIndexedAt": "2026-11-22T00:34:32.798Z",
+      "url": "https://www.dreamworkhq.com/job/97769005-3be0-4211-ad08-af3e1324719d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "f1638bfc-926e-4c2c-ab5d-6c19c96d26eb",
@@ -8045,21 +7760,6 @@
       "url": "https://www.dreamworkhq.com/job/5eb35782-f763-4241-b647-134dc90442fe?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "7d0cb95b-2a89-4e37-8ea2-c4aa925e8d71",
-      "title": "Summer 2027 Internship - Member of Technical Staff - Frontend",
-      "company": "Armadin",
-      "companyDomain": "armadin.com",
-      "location": "Palo Alto",
-      "remoteType": "onsite",
-      "salaryMin": 156000,
-      "salaryMax": 156000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-13T19:51:20.848Z",
-      "firstIndexedAt": "2026-11-22T00:32:27.518Z",
-      "url": "https://www.dreamworkhq.com/job/7d0cb95b-2a89-4e37-8ea2-c4aa925e8d71?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "2eb419d5-e373-4f79-919c-e1e09b220d7e",
       "title": "Technical Lead Manager - Frontend",
       "company": "Armadin",
@@ -8073,6 +7773,21 @@
       "postedAt": "2026-09-29T21:07:07.550Z",
       "firstIndexedAt": "2026-11-22T00:32:27.518Z",
       "url": "https://www.dreamworkhq.com/job/2eb419d5-e373-4f79-919c-e1e09b220d7e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "7d0cb95b-2a89-4e37-8ea2-c4aa925e8d71",
+      "title": "Summer 2027 Internship - Member of Technical Staff - Frontend",
+      "company": "Armadin",
+      "companyDomain": "armadin.com",
+      "location": "Palo Alto",
+      "remoteType": "onsite",
+      "salaryMin": 156000,
+      "salaryMax": 156000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-10-13T19:51:20.848Z",
+      "firstIndexedAt": "2026-11-22T00:32:27.518Z",
+      "url": "https://www.dreamworkhq.com/job/7d0cb95b-2a89-4e37-8ea2-c4aa925e8d71?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "2d3bac8c-d85c-4506-82a4-92a67a97cb0e",
@@ -8150,21 +7865,6 @@
       "url": "https://www.dreamworkhq.com/job/0f7dd8b0-072e-4603-ab66-8dc669f80b8f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "f366b9c5-832c-459b-828f-e64353c5e56f",
-      "title": "Software Engineer Frontend, India",
-      "company": "Doxel",
-      "companyDomain": "doxel.ai",
-      "location": "Bengaluru, Karnataka",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T06:20:10.344Z",
-      "firstIndexedAt": "2026-11-21T14:02:36.823Z",
-      "url": "https://www.dreamworkhq.com/job/f366b9c5-832c-459b-828f-e64353c5e56f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "18c975bb-8754-43eb-b680-6efdd31b6bec",
       "title": "Software Engineer 2, Front End",
       "company": "Chamberlain",
@@ -8178,36 +7878,6 @@
       "postedAt": "2026-11-19T14:46:01.687Z",
       "firstIndexedAt": "2026-11-21T13:50:02.435Z",
       "url": "https://www.dreamworkhq.com/job/18c975bb-8754-43eb-b680-6efdd31b6bec?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "24d8afe2-2fec-4433-a392-b547c3899ff3",
-      "title": "Frontend Engineer",
-      "company": "Catawiki",
-      "companyDomain": "catawiki.com",
-      "location": "Lisbon, Portugal",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T05:32:18.000Z",
-      "firstIndexedAt": "2026-11-21T13:15:42.849Z",
-      "url": "https://www.dreamworkhq.com/job/24d8afe2-2fec-4433-a392-b547c3899ff3?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "79aa19f8-26c3-4d79-a694-5f18ab374dc7",
-      "title": "Frontend Engineer",
-      "company": "Catawiki",
-      "companyDomain": "catawiki.com",
-      "location": "Amsterdam, Netherlands",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T05:24:57.000Z",
-      "firstIndexedAt": "2026-11-21T13:15:42.849Z",
-      "url": "https://www.dreamworkhq.com/job/79aa19f8-26c3-4d79-a694-5f18ab374dc7?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "9dee81c4-fd08-447f-a7e5-0d746577508d",
@@ -8310,7 +7980,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T15:31:46.346Z",
+      "postedAt": "2026-11-20T18:01:47.534Z",
       "firstIndexedAt": "2026-11-21T04:21:50.779Z",
       "url": "https://www.dreamworkhq.com/job/4b76e96c-72c6-4df6-85d3-f011c1fefc64?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -8330,21 +8000,6 @@
       "url": "https://www.dreamworkhq.com/job/29ebb3cc-c504-4f39-8732-7614b74b8b2c?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "6e2f7082-0ca1-4d1d-9b61-9ddb19debccd",
-      "title": "Senior Full Stack (Node.js & React)",
-      "company": "Adentis",
-      "companyDomain": "adentis.pt",
-      "location": "Porto",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T12:38:52.000Z",
-      "firstIndexedAt": "2026-11-21T03:30:25.252Z",
-      "url": "https://www.dreamworkhq.com/job/6e2f7082-0ca1-4d1d-9b61-9ddb19debccd?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "dd6f5d4f-5cc9-4a95-bd04-35de3d4e82a3",
       "title": ".NET/React Developer",
       "company": "Devoteam",
@@ -8358,6 +8013,21 @@
       "postedAt": "2026-11-20T12:39:21.000Z",
       "firstIndexedAt": "2026-11-21T03:30:25.252Z",
       "url": "https://www.dreamworkhq.com/job/dd6f5d4f-5cc9-4a95-bd04-35de3d4e82a3?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "6e2f7082-0ca1-4d1d-9b61-9ddb19debccd",
+      "title": "Senior Full Stack (Node.js & React)",
+      "company": "Adentis",
+      "companyDomain": "adentis.pt",
+      "location": "Porto",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-20T12:38:52.000Z",
+      "firstIndexedAt": "2026-11-21T03:30:25.252Z",
+      "url": "https://www.dreamworkhq.com/job/6e2f7082-0ca1-4d1d-9b61-9ddb19debccd?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "a0843129-1e74-43b5-b5af-9e1f4d6cc9b6",
@@ -8385,7 +8055,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T18:17:04.136Z",
+      "postedAt": "2026-11-21T06:32:01.076Z",
       "firstIndexedAt": "2026-11-21T02:58:16.785Z",
       "url": "https://www.dreamworkhq.com/job/8b827814-004c-4bf7-b48a-40a6adc35569?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -8400,7 +8070,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T17:48:23.676Z",
+      "postedAt": "2026-11-19T18:02:36.344Z",
       "firstIndexedAt": "2026-11-21T02:44:28.036Z",
       "url": "https://www.dreamworkhq.com/job/e10651a8-9e04-4178-a738-66b67fd522d1?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -8598,21 +8268,6 @@
       "postedAt": null,
       "firstIndexedAt": "2026-11-20T21:02:36.384Z",
       "url": "https://www.dreamworkhq.com/job/4334742e-1488-4712-bd0e-4236cf76dede?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "78039cb5-5f26-4912-9b0e-fa9974614b4e",
-      "title": "Front-End Engineer",
-      "company": "Manulife",
-      "companyDomain": "manulife.com",
-      "location": "Waterloo, Ontario",
-      "remoteType": "hybrid",
-      "salaryMin": 61000,
-      "salaryMax": 96000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T18:45:41.292Z",
-      "firstIndexedAt": "2026-11-20T20:48:23.584Z",
-      "url": "https://www.dreamworkhq.com/job/78039cb5-5f26-4912-9b0e-fa9974614b4e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "6c8a8d4f-b67c-41be-9818-048ed3beba67",
@@ -8825,21 +8480,6 @@
       "url": "https://www.dreamworkhq.com/job/065971b5-7913-4bc8-b44e-1f6d7791a6d8?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
-      "id": "b7674613-7d9d-4f98-a3dd-f9cfab8c655b",
-      "title": "Senior Software Engineer (TypeScript) - Marketplaces, SSC",
-      "company": "Elastic",
-      "companyDomain": "elastic.co",
-      "location": "Spain",
-      "remoteType": null,
-      "salaryMin": 76000,
-      "salaryMax": 119000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T11:41:16.000Z",
-      "firstIndexedAt": "2026-11-20T13:30:47.388Z",
-      "url": "https://www.dreamworkhq.com/job/b7674613-7d9d-4f98-a3dd-f9cfab8c655b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
       "id": "718c293d-642e-4267-b326-7cfa2f180d55",
       "title": "Senior Software Engineer (TypeScript) - Marketplaces, SSC",
       "company": "Elastic",
@@ -8855,6 +8495,21 @@
       "url": "https://www.dreamworkhq.com/job/718c293d-642e-4267-b326-7cfa2f180d55?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
+      "id": "b7674613-7d9d-4f98-a3dd-f9cfab8c655b",
+      "title": "Senior Software Engineer (TypeScript) - Marketplaces, SSC",
+      "company": "Elastic",
+      "companyDomain": "elastic.co",
+      "location": "Spain",
+      "remoteType": null,
+      "salaryMin": 76000,
+      "salaryMax": 119000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-20T11:41:16.000Z",
+      "firstIndexedAt": "2026-11-20T13:30:47.388Z",
+      "url": "https://www.dreamworkhq.com/job/b7674613-7d9d-4f98-a3dd-f9cfab8c655b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
       "id": "b7090e30-f01b-42c0-ab6e-cb658539e5ab",
       "title": "Front End Applications Engineer",
       "company": "Flowserve",
@@ -8865,24 +8520,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T19:03:54.260Z",
+      "postedAt": "2026-11-19T10:31:14.461Z",
       "firstIndexedAt": "2026-11-20T13:21:39.561Z",
       "url": "https://www.dreamworkhq.com/job/b7090e30-f01b-42c0-ab6e-cb658539e5ab?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "49eb51d3-933b-4860-a6dd-2fb5965f2a0d",
-      "title": "Full Stack Developer (NestJS / React) — BroSettlement",
-      "company": "SpaceBus",
-      "companyDomain": null,
-      "location": "Europe",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T13:22:52.173Z",
-      "firstIndexedAt": "2026-11-20T12:24:20.502Z",
-      "url": "https://www.dreamworkhq.com/job/49eb51d3-933b-4860-a6dd-2fb5965f2a0d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "18853be9-8275-4ae9-858a-a23ff21cfd0e",
@@ -8900,6 +8540,21 @@
       "url": "https://www.dreamworkhq.com/job/18853be9-8275-4ae9-858a-a23ff21cfd0e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
+      "id": "49eb51d3-933b-4860-a6dd-2fb5965f2a0d",
+      "title": "Full Stack Developer (NestJS / React) — BroSettlement",
+      "company": "SpaceBus",
+      "companyDomain": null,
+      "location": "Europe",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-20T13:22:52.173Z",
+      "firstIndexedAt": "2026-11-20T12:24:20.502Z",
+      "url": "https://www.dreamworkhq.com/job/49eb51d3-933b-4860-a6dd-2fb5965f2a0d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
       "id": "82b7e402-0076-480c-aab5-c6e2eecf9ea1",
       "title": "Front End Developer",
       "company": "Booz Allen Hamilton",
@@ -8910,7 +8565,7 @@
       "salaryMax": 126000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T15:21:10.010Z",
+      "postedAt": "2026-11-20T03:37:28.040Z",
       "firstIndexedAt": "2026-11-20T12:12:03.543Z",
       "url": "https://www.dreamworkhq.com/job/82b7e402-0076-480c-aab5-c6e2eecf9ea1?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
@@ -8928,36 +8583,6 @@
       "postedAt": "2026-11-20T10:40:00.940Z",
       "firstIndexedAt": "2026-11-20T11:07:24.145Z",
       "url": "https://www.dreamworkhq.com/job/c4196615-924e-49ee-82d3-197933d9996f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "edf3f3c8-beab-4868-9887-3dc06033d6ec",
-      "title": "Tech Lead - Ingeniero/a Fullstack React",
-      "company": "Digital Talent Agency",
-      "companyDomain": "zemsania.com",
-      "location": "Málaga, Málaga",
-      "remoteType": "hybrid",
-      "salaryMin": 51000,
-      "salaryMax": 61000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T00:00:00.000Z",
-      "firstIndexedAt": "2026-11-20T10:47:04.036Z",
-      "url": "https://www.dreamworkhq.com/job/edf3f3c8-beab-4868-9887-3dc06033d6ec?utm_source=github&utm_campaign=gh-frontend-react-jobs"
-    },
-    {
-      "id": "6e145209-d174-4030-a6d1-3273fa1dad40",
-      "title": "Senior Full Stack Developer - Java javascript",
-      "company": "UST",
-      "companyDomain": "ust.com",
-      "location": "Madrid, Madrid",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "firstIndexedAt": "2026-11-20T10:47:04.036Z",
-      "url": "https://www.dreamworkhq.com/job/6e145209-d174-4030-a6d1-3273fa1dad40?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "13076575-fc24-4518-9e99-31acf7b83b49",
@@ -8985,9 +8610,84 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T11:58:41.553Z",
+      "postedAt": "2026-11-20T00:22:35.427Z",
       "firstIndexedAt": "2026-11-20T06:01:43.262Z",
       "url": "https://www.dreamworkhq.com/job/c0b2f382-084b-4fa2-84e3-6262c41b91d3?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "5aa37f84-9e44-4db0-a6a2-8572e5359585",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Mexicali, Baja California, Mexico",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:30.754Z",
+      "firstIndexedAt": "2026-11-20T05:00:58.630Z",
+      "url": "https://www.dreamworkhq.com/job/5aa37f84-9e44-4db0-a6a2-8572e5359585?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "d1e95af6-fe1e-4117-9f9c-256a27d94d14",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Antofagasta, Chile",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:54.627Z",
+      "firstIndexedAt": "2026-11-20T05:00:58.630Z",
+      "url": "https://www.dreamworkhq.com/job/d1e95af6-fe1e-4117-9f9c-256a27d94d14?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "989c7d0b-401d-4b5b-95da-8a99ffba90c5",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Lima, Peru",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:28.328Z",
+      "firstIndexedAt": "2026-11-20T05:00:58.630Z",
+      "url": "https://www.dreamworkhq.com/job/989c7d0b-401d-4b5b-95da-8a99ffba90c5?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "9c1b6d4d-f752-40a7-89c2-0b6e9746c40e",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Mendoza, Argentina",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:48.876Z",
+      "firstIndexedAt": "2026-11-20T05:00:58.630Z",
+      "url": "https://www.dreamworkhq.com/job/9c1b6d4d-f752-40a7-89c2-0b6e9746c40e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "2840f350-3ee8-4334-9cbe-905096dd1886",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Managua, Nicaragua",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:40:10.965Z",
+      "firstIndexedAt": "2026-11-20T05:00:58.630Z",
+      "url": "https://www.dreamworkhq.com/job/2840f350-3ee8-4334-9cbe-905096dd1886?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     },
     {
       "id": "087b575f-abbd-49c9-bf85-f7e068185c24",
@@ -9003,6 +8703,306 @@
       "postedAt": "2026-11-19T18:39:40.194Z",
       "firstIndexedAt": "2026-11-20T05:00:58.630Z",
       "url": "https://www.dreamworkhq.com/job/087b575f-abbd-49c9-bf85-f7e068185c24?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "3b8462d6-4ac0-4ed1-bf6c-417272140ad9",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Comayagua, Honduras",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:40:10.388Z",
+      "firstIndexedAt": "2026-11-20T05:00:58.630Z",
+      "url": "https://www.dreamworkhq.com/job/3b8462d6-4ac0-4ed1-bf6c-417272140ad9?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "da4823d3-cfa3-4a2e-b8f6-833f925d9dab",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Linden, Guyana",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:40:01.005Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/da4823d3-cfa3-4a2e-b8f6-833f925d9dab?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "4c092dc6-b069-4492-b46a-ec928f1f1d9e",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Brasília, Federal District, Brazil",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:06.058Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/4c092dc6-b069-4492-b46a-ec928f1f1d9e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "8e5eb3dc-3901-428b-8954-9a034128889e",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Santiago, Chile",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:52.362Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/8e5eb3dc-3901-428b-8954-9a034128889e?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "57203dfa-0d11-4156-a609-2545d6a8fa5d",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "La Paz, Bolivia",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:49.482Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/57203dfa-0d11-4156-a609-2545d6a8fa5d?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "e32f2418-5a72-4875-a4e0-d1310a41c6ef",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Recife, Pernambuco, Brazil",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:39.039Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/e32f2418-5a72-4875-a4e0-d1310a41c6ef?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "8cf04b86-18a6-456a-b45d-465a9cc4b6b2",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Guayaquil, Guayas, Ecuador",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:24.513Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/8cf04b86-18a6-456a-b45d-465a9cc4b6b2?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "2f2b256d-bcc4-4ca1-9a44-3800f85bd87b",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Antigua Guatemala, Guatemala",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:40:08.673Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/2f2b256d-bcc4-4ca1-9a44-3800f85bd87b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "e6f9f6e6-8794-4884-b28d-b4c5a61daeb4",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "San Jose, Costa Rica",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:42.689Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/e6f9f6e6-8794-4884-b28d-b4c5a61daeb4?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "dc5838de-b82a-46b2-bc71-c479c2b6fe06",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Iquitos, Peru",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:26.644Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/dc5838de-b82a-46b2-bc71-c479c2b6fe06?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "0c34099b-604f-4804-91f3-b41d77d9b864",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Ciudad Juárez, Mexico",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:13.154Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/0c34099b-604f-4804-91f3-b41d77d9b864?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "14719e99-7318-4175-a7d5-ca27832c8282",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Cartago, Costa Rica",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:58.410Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/14719e99-7318-4175-a7d5-ca27832c8282?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "30c16b94-1786-4dd8-b5cd-dd567c3510e8",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Cali, Valle del Cauca, Colombia",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:08.709Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/30c16b94-1786-4dd8-b5cd-dd567c3510e8?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "dbc270b9-4fc6-4a2d-afaf-cf6985c56af9",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Naucalpan, Mexico",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:34.654Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/dbc270b9-4fc6-4a2d-afaf-cf6985c56af9?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "5e9269d8-829f-4705-beae-51a3dd8861cf",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Colón, Panama",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:15.658Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/5e9269d8-829f-4705-beae-51a3dd8861cf?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "9217db5f-ee2a-4585-815e-d75d5c576a78",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Curitiba, Paraná, Brazil",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:18.263Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/9217db5f-ee2a-4585-815e-d75d5c576a78?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "753dc0ef-a4df-43dc-9708-feb05c96bd3f",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Montevideo, Uruguay",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:33.162Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/753dc0ef-a4df-43dc-9708-feb05c96bd3f?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "88405216-06cb-4c5b-8acb-fff18486c615",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Liberia, Costa Rica",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:58.933Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/88405216-06cb-4c5b-8acb-fff18486c615?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "36a00236-51f1-4fad-9d65-310c2e8e307b",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Encarnacion, Paraguay",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:40:02.672Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/36a00236-51f1-4fad-9d65-310c2e8e307b?utm_source=github&utm_campaign=gh-frontend-react-jobs"
+    },
+    {
+      "id": "41820237-8863-4109-8d5f-2901cf97e3a8",
+      "title": "Senior Laravel Developer + React - Remote, Latin America",
+      "company": "Bluelightconsulting",
+      "companyDomain": "bluelightconsulting.com",
+      "location": "Cuenca, Ecuador",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-19T18:39:55.492Z",
+      "firstIndexedAt": "2026-11-20T05:00:55.803Z",
+      "url": "https://www.dreamworkhq.com/job/41820237-8863-4109-8d5f-2901cf97e3a8?utm_source=github&utm_campaign=gh-frontend-react-jobs"
     }
   ]
 }
