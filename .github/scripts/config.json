@@ -47,7 +47,7 @@
     }
   ],
   "usOnly": false,
-  "titleInclude": "front[- ]?end|react|\\bui engineer\\b|user interface|web develop|javascript|typescript|angular|vue|svelte|next\\.?js",
+  "titleInclude": "front[- ]?end|\\breact(?:js|native|\\d+)?\\b|\\bui engineer\\b|user interface|web develop|javascript|typescript|angular|vue|svelte|next\\.?js",
   "titleExclude": "director|\\bvp\\b|head of|chief",
   "maxRows": 600,
   "minRows": 25,
